@@ -117,8 +117,10 @@
 
 </details>
 
+</details>
+
 <details>
-<summary><strong>💻 Курсовые по программированию: C++ и Windows API</strong></summary>
+<summary><strong>💻 Десктопные приложения — курсовые на C++ и Windows API</strong></summary>
 
 Настольные приложения на C++17 с интерфейсом на чистом Windows API — без фреймворков и сторонних библиотек; объектно-ориентированная архитектура, UML-диаграммы, пояснительные записки по ГОСТ. Разработаны и собраны в Code::Blocks (MinGW-w64 GCC).
 
@@ -126,8 +128,6 @@
 |---|---|---|
 | [restaurant-order-system](https://github.com/DarkSwordman999/restaurant-order-system) | ресторан: обработка заказов «зал / кухня» — столы и меню, заказ от создания до подачи, очередь кухни, статусы блюд, выручка за день | C++17, Windows API, Code::Blocks |
 | [construction-doc-storage](https://github.com/DarkSwordman999/construction-doc-storage) | строительство: хранилище проектной документации — реестр документов, триграммный поиск по фрагменту и с опечатками (сходство Жаккара), сохранение и загрузка | C++17, Windows API (Unicode), Code::Blocks |
-
-</details>
 
 </details>
 
