@@ -28,7 +28,8 @@
 
 </div>
 
-## ⚡ Коротко
+<details>
+<summary><strong>⚡ Коротко</strong></summary>
 
 - 🌷 **ФлораПлан** — информационная система планирования закупок и продаж цветов: FastAPI + React, PostgreSQL, Docker, прогноз спроса, автотесты от модульных до нагрузочных, релиз для Windows.
 - 🚕 **TAXI-db** — год реальных поездок такси Чикаго (730 000) в PostgreSQL: загрузка из открытого API, SQL-аналитика, GUI, 204 автопроверки в GitHub Actions.
@@ -41,7 +42,10 @@
 - 🚀 **7 проектов Яндекс Практикума**: Django, DRF, JWT, React, Docker, CI/CD через GitHub Actions.
 - 🗄️ **3 проекта по базам данных**: PostgreSQL, PL/pgSQL, T-SQL; 8 лабораторных по администрированию с отчётами и единым сценарием запуска.
 
-## 📜 Сертификаты
+</details>
+
+<details>
+<summary><strong>📜 Сертификаты</strong></summary>
 
 <table>
 <tr>
@@ -60,13 +64,19 @@
 - ✅ проверить самому: загрузить PDF и `.sig` в [сервис проверки электронной подписи на Госуслугах](https://e-trust.gosuslugi.ru/check/sign)
 - 🔎 [контрольные суммы, сведения о подписи и все сертификаты](certificates/)
 
-Практика по PostgreSQL — в разделе [«Базы данных»](#️-базы-данных): [DATABASE](https://github.com/DarkSwordman999/DATABASE), [TAXI-db](https://github.com/DarkSwordman999/TAXI-db), [VUZ-db](https://github.com/DarkSwordman999/VUZ-db).
+Практика по PostgreSQL — в разделе [«Базы данных»](#базы-данных): [DATABASE](https://github.com/DarkSwordman999/DATABASE), [TAXI-db](https://github.com/DarkSwordman999/TAXI-db), [VUZ-db](https://github.com/DarkSwordman999/VUZ-db).
 
 </td>
 </tr>
 </table>
 
-## 🎓 Основа ВКР: системы поддержки принятия решений на машинном обучении
+</details>
+
+<details open>
+<summary><strong>📊 Data Science</strong></summary>
+
+<details>
+<summary><strong>🎓 Основа ВКР: системы поддержки принятия решений на машинном обучении</strong></summary>
 
 Практические работы по курсу «Программная инженерия» (ТулГУ, ИПМКН): обследование и анализ осуществимости, требования и ТЗ по ГОСТ 34.602-89, функциональная (IDEF0, IDEF3) и объектная (UML) модели, план проекта, первый прототип ML-модели на синтетических данных.
 
@@ -75,19 +85,61 @@
 | [credit-scoring-dss](https://github.com/DarkSwordman999/credit-scoring-dss) | СППР оценки кредитоспособности физических лиц: стоп-факторы, долговая нагрузка, вероятность дефолта (PD), объяснение факторов; прототип сравнивает логистическую регрессию и градиентный бустинг | Python, pandas, scikit-learn, IDEF0, UML |
 | [flower-demand-planning](https://github.com/DarkSwordman999/flower-demand-planning) | ФлораПлан — планирование закупок и продаж цветов: партионный учёт по срокам (FEFO), прогноз спроса с квантилями P50 / P80 / P95, заказ поставщику по модели «продавца газет», уценка. От обследования и ТЗ по ГОСТ до работающей системы: веб-интерфейс, Docker, автотесты (pytest, Playwright, Locust) в GitHub Actions, релиз для Windows; в ветке `ml` — прогноз на градиентном бустинге | Python, FastAPI, React, TypeScript, PostgreSQL, Docker, IDEF0, UML |
 
-## 📊 Анализ данных
+</details>
+
+<details>
+<summary><strong>📊 Анализ данных</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
 | [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | как ВРП, инвестиции и доходы населения влияют на уровень бедности, продолжительность жизни и обеспеченность жильём в регионах России: данные сборника Росстата «Регионы России» (2025), очистка и объединение, описательная статистика, множественная регрессия; лучше всего объясняется уровень бедности (**R² = 0.735**), главный фактор его снижения — рост доходов | Python, pandas, scikit-learn, statsmodels |
 
-## 🤖 Языковые модели
+</details>
+
+<details>
+<summary><strong>🤖 Языковые модели</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
 | [visual-prolog-llm](https://github.com/DarkSwordman999/visual-prolog-llm) | дообучение LLM писать код на редком языке Visual Prolog. Гипотеза: учебные примеры «пояснение → код» полезнее сырого кода с GitHub. Сделаны датасет из 6 источников (GitHub, wiki, учебники, библиотека PFC), фильтр языка по содержимому файла, LoRA-адаптер для Qwen2.5-Coder-1.5B и бенчмарк. Исследование продолжается: следующий шаг — проверка ответов модели компилятором | Python, PyTorch, Unsloth, LoRA / QLoRA, Google Colab |
 
-## 🏦 Курс Python от практика из Сбера — 8 лабораторных
+</details>
+
+</details>
+
+<details>
+<summary><strong>⚙️ Backend</strong></summary>
+
+<details>
+<summary><strong>🚀 Проекты Яндекс Практикума</strong></summary>
+
+| Проект | Описание | Стек |
+|---|---|---|
+| [kittygram-final-ad](https://github.com/DarkSwordman999/kittygram-final-ad) | fullstack-приложение в Docker, CI/CD через GitHub Actions | Django, React, Docker, GitHub Actions |
+| [api-final-yatube-ad](https://github.com/DarkSwordman999/api-final-yatube-ad) | API соцсети: посты, комментарии, группы, подписки, JWT | Django REST Framework, SimpleJWT |
+| [api_yatube](https://github.com/DarkSwordman999/api_yatube) | REST API для соцсети Yatube | Django REST Framework |
+| [django_sprint4](https://github.com/DarkSwordman999/django_sprint4) | Blogicum: регистрация, аутентификация, восстановление пароля | Django |
+| [django_sprint3](https://github.com/DarkSwordman999/django_sprint3) | Blogicum: модели, представления, шаблоны | Django |
+| [django_sprint1](https://github.com/DarkSwordman999/django_sprint1) | Blogicum: вёрстка ленты и страниц | HTML, Bootstrap 5 |
+| [the_snake](https://github.com/DarkSwordman999/the_snake) | игра «Змейка» | Pygame, pytest |
+
+</details>
+
+<a name="базы-данных"></a>
+
+<details>
+<summary><strong>🗄️ Базы данных</strong></summary>
+
+| Проект | Описание | Стек |
+|---|---|---|
+| [DATABASE](https://github.com/DarkSwordman999/DATABASE) | ПАБД: база SALES — 8 лабораторных работ (сервер в сети, объёмная БД и индексы, пользовательские типы, резервное копирование в rar-архив и восстановление из N-томного архива, функции на C, перенос в MS SQL Server, представления и функции T-SQL, программы на C# и Python), защиты ЛР2, ЛР3 и ЛР4, отчёты, единый сценарий запуска | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
+| [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | база данных успеваемости вуза | PostgreSQL, PL/pgSQL |
+| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | год реальных поездок такси Чикаго (730 000): загрузка из открытого API мэрии, SQL-аналитика, представления и функции, GUI, документация по ГОСТ, 204 автопроверки в GitHub Actions | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
+
+</details>
+
+<details>
+<summary><strong>🏦 Курс Python от практика из Сбера — 8 лабораторных</strong></summary>
 
 > **Преподаватель — Алексей Васильевич Цымлов** ([@Tsymlov](https://github.com/Tsymlov))
 > - руководил направлением в **Сбербанке** — департамент экспериментальных систем машинного обучения;
@@ -107,27 +159,12 @@
 | 7 | [lab7_Databases](https://github.com/DarkSwordman999/lab7_Databases) | учёт студентов, курсов и оценок: sqlite3, JOIN-отчёты, ORM-модель, 4 миграции схемы | sqlite3, SQLAlchemy, Alembic, pytest — 32 теста |
 | 8 | [lab8_Ecosystem](https://github.com/DarkSwordman999/lab8_Ecosystem) | Booktracker — учёт прочитанных книг с подгрузкой по ISBN из Open Library; архитектура MVC, слой сервисов, шаблон Repository | Poetry, requests, argparse, pytest — 44 теста |
 
-## 🚀 Проекты Яндекс Практикума
+</details>
 
-| Проект | Описание | Стек |
-|---|---|---|
-| [kittygram-final-ad](https://github.com/DarkSwordman999/kittygram-final-ad) | fullstack-приложение в Docker, CI/CD через GitHub Actions | Django, React, Docker, GitHub Actions |
-| [api-final-yatube-ad](https://github.com/DarkSwordman999/api-final-yatube-ad) | API соцсети: посты, комментарии, группы, подписки, JWT | Django REST Framework, SimpleJWT |
-| [api_yatube](https://github.com/DarkSwordman999/api_yatube) | REST API для соцсети Yatube | Django REST Framework |
-| [django_sprint4](https://github.com/DarkSwordman999/django_sprint4) | Blogicum: регистрация, аутентификация, восстановление пароля | Django |
-| [django_sprint3](https://github.com/DarkSwordman999/django_sprint3) | Blogicum: модели, представления, шаблоны | Django |
-| [django_sprint1](https://github.com/DarkSwordman999/django_sprint1) | Blogicum: вёрстка ленты и страниц | HTML, Bootstrap 5 |
-| [the_snake](https://github.com/DarkSwordman999/the_snake) | игра «Змейка» | Pygame, pytest |
+</details>
 
-## 🗄️ Базы данных
-
-| Проект | Описание | Стек |
-|---|---|---|
-| [DATABASE](https://github.com/DarkSwordman999/DATABASE) | ПАБД: база SALES — 8 лабораторных работ (сервер в сети, объёмная БД и индексы, пользовательские типы, резервное копирование в rar-архив и восстановление из N-томного архива, функции на C, перенос в MS SQL Server, представления и функции T-SQL, программы на C# и Python), защиты ЛР2, ЛР3 и ЛР4, отчёты, единый сценарий запуска | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
-| [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | база данных успеваемости вуза | PostgreSQL, PL/pgSQL |
-| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | год реальных поездок такси Чикаго (730 000): загрузка из открытого API мэрии, SQL-аналитика, представления и функции, GUI, документация по ГОСТ, 204 автопроверки в GitHub Actions | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
-
-## 💻 Курсовые по программированию: C++ и Windows API
+<details>
+<summary><strong>💻 Десктопные приложения — курсовые на C++ и Windows API</strong></summary>
 
 Настольные приложения на C++17 с интерфейсом на чистом Windows API — без фреймворков и сторонних библиотек; объектно-ориентированная архитектура, UML-диаграммы, пояснительные записки по ГОСТ. Разработаны и собраны в Code::Blocks (MinGW-w64 GCC).
 
@@ -135,3 +172,5 @@
 |---|---|---|
 | [restaurant-order-system](https://github.com/DarkSwordman999/restaurant-order-system) | ресторан: обработка заказов «зал / кухня» — столы и меню, заказ от создания до подачи, очередь кухни, статусы блюд, выручка за день | C++17, Windows API, Code::Blocks |
 | [construction-doc-storage](https://github.com/DarkSwordman999/construction-doc-storage) | строительство: хранилище проектной документации — реестр документов, триграммный поиск по фрагменту и с опечатками (сходство Жаккара), сохранение и загрузка | C++17, Windows API (Unicode), Code::Blocks |
+
+</details>
