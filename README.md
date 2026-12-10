@@ -41,7 +41,7 @@
 - 🏦 **Курс Python от практика из Сбера** — 8 лабораторных у бывшего руководителя направления ML в Сбербанке: от Git до FastAPI, SQLAlchemy + Alembic и MVC + Repository, с автотестами и CI.
 - 💻 **2 курсовые на C++ и Windows API**: настольные приложения без фреймворков — ресторан «зал / кухня» и хранилище документации с триграммным поиском.
 - 🚀 **7 проектов Яндекс Практикума**: Django, DRF, JWT, React, Docker, CI/CD через GitHub Actions.
-- 🗄️ **3 проекта по базам данных**: PostgreSQL, PL/pgSQL, T-SQL; 8 лабораторных по администрированию с отчётами и единым сценарием запуска.
+- 🗄️ **3 проекта по базам данных**: PostgreSQL, PL/pgSQL, T-SQL; администрирование SALES, SQL-отчёты и воспроизводимые замеры.
 
 </details>
 
@@ -133,7 +133,7 @@
 
 | Проект | Описание | Стек |
 |---|---|---|
-| [DATABASE](https://github.com/DarkSwordman999/DATABASE) | ПАБД: база SALES — 8 лабораторных работ (сервер в сети, объёмная БД и индексы, пользовательские типы, резервное копирование в rar-архив и восстановление из N-томного архива, функции на C, перенос в MS SQL Server, представления и функции T-SQL, программы на C# и Python), защиты ЛР2, ЛР3 и ЛР4, отчёты, единый сценарий запуска | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
+| [DATABASE](https://github.com/DarkSwordman999/DATABASE) | Администрирование базы SALES: PostgreSQL и SQL Server, индексы и замеры на 2 млн записей, резервное копирование с проверкой восстановления, миграция, пользовательские типы и функции на C, приложения на C# и Python. Сценарии запуска через `./help` | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
 | [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | Аналитика успеваемости на данных OULAD: 32 593 зачисления на 22 запуска модулей и 10,7 млн записей активности. Транзакционный импорт, когортный анализ первых четырёх недель, `./help`, GUI, CSV и автотесты. [Замер материализации](https://github.com/DarkSwordman999/VUZ-db/blob/main/docs/performance.md): 5,43 с прямого расчёта и 0,099 мс чтения готового отчёта | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
 | [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Поездки такси Чикаго из открытого API: очистка и загрузка, SQL-аналитика, функции и представления, GUI и автотесты. [Замер индекса по дате](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) на 730 000 поездках: 168,570 → 0,956 мс | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
 
