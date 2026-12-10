@@ -134,8 +134,8 @@
 | Проект | Описание | Стек |
 |---|---|---|
 | [DATABASE](https://github.com/DarkSwordman999/DATABASE) | ПАБД: база SALES — 8 лабораторных работ (сервер в сети, объёмная БД и индексы, пользовательские типы, резервное копирование в rar-архив и восстановление из N-томного архива, функции на C, перенос в MS SQL Server, представления и функции T-SQL, программы на C# и Python), защиты ЛР2, ЛР3 и ЛР4, отчёты, единый сценарий запуска | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
-| [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | OULAD: 32 593 зачисления на 22 запуска модулей и 10,7 млн записей активности. Транзакционный импорт, когортный анализ первых четырёх недель, `./help`, GUI, CSV и автотесты. [Замер материализации](https://github.com/DarkSwordman999/VUZ-db/blob/main/docs/performance.md): 5,43 с прямого расчёта и 0,099 мс чтения готового отчёта | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
-| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | поездки такси Чикаго из открытого API: очистка и загрузка, SQL-аналитика, функции и представления, GUI и автотесты. [Замер индекса по дате](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) на 730 000 поездках: 168,570 → 0,956 мс | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
+| [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | Аналитика успеваемости на данных OULAD: 32 593 зачисления на 22 запуска модулей и 10,7 млн записей активности. Транзакционный импорт, когортный анализ первых четырёх недель, `./help`, GUI, CSV и автотесты. [Замер материализации](https://github.com/DarkSwordman999/VUZ-db/blob/main/docs/performance.md): 5,43 с прямого расчёта и 0,099 мс чтения готового отчёта | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
+| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Поездки такси Чикаго из открытого API: очистка и загрузка, SQL-аналитика, функции и представления, GUI и автотесты. [Замер индекса по дате](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) на 730 000 поездках: 168,570 → 0,956 мс | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
 
 </details>
 
