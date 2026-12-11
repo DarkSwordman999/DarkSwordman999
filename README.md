@@ -65,7 +65,7 @@
 - ✅ проверить самому: загрузить PDF и `.sig` в [сервис проверки электронной подписи на Госуслугах](https://e-trust.gosuslugi.ru/check/sign)
 - 🔎 [контрольные суммы, сведения о подписи и все сертификаты](certificates/)
 
-Практика по PostgreSQL — в разделе [«Базы данных»](#базы-данных): [SALES DATABASE](https://github.com/DarkSwordman999/SALES-DATABASE), [TAXI-db](https://github.com/DarkSwordman999/TAXI-db), [VUZ-db](https://github.com/DarkSwordman999/VUZ-db).
+Практика по PostgreSQL — в разделе [«Базы данных»](#базы-данных): [SALES](https://github.com/DarkSwordman999/SALES), [TAXI-db](https://github.com/DarkSwordman999/TAXI-db), [VUZ-db](https://github.com/DarkSwordman999/VUZ-db).
 
 </td>
 </tr>
@@ -133,7 +133,7 @@
 
 | Проект | Описание | Стек |
 |---|---|---|
-| [SALES DATABASE](https://github.com/DarkSwordman999/SALES-DATABASE) | Розничные продажи и остатки в PostgreSQL: 125 751 строка продаж и возвратов, 284 755 строк остатков и тест продажи последней единицы с двух касс. Замеры индексов на 2 млн строк, проверка резервного восстановления и перенос в SQL Server. [Документация](https://github.com/DarkSwordman999/SALES-DATABASE/tree/main/docs) | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
+| [SALES](https://github.com/DarkSwordman999/SALES) | Розничные продажи и остатки в PostgreSQL: 125 751 строка продаж и возвратов, 284 755 строк остатков и тест продажи последней единицы с двух касс. Замеры индексов на 2 млн строк, проверка резервного восстановления и перенос в SQL Server. [Документация](https://github.com/DarkSwordman999/SALES/tree/main/docs) | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
 | [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | Аналитика успеваемости на данных OULAD: 32 593 зачисления на 22 запуска модулей и 10,7 млн записей активности. Транзакционный импорт, когортный анализ первых четырёх недель, `./help`, GUI, CSV и автотесты. [Замер материализации](https://github.com/DarkSwordman999/VUZ-db/blob/main/docs/performance.md): 5,43 с прямого расчёта и 0,099 мс чтения готового отчёта | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
 | [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Поездки такси Чикаго из открытого API: очистка и загрузка, SQL-аналитика, функции и представления, GUI и автотесты. [Замер индекса по дате](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) на 730 000 поездках: 168,570 → 0,956 мс | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
 
