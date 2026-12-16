@@ -39,7 +39,7 @@
 - 🎓 **2 проекта — основа ВКР**: СППР на машинном обучении, от обследования и ТЗ по ГОСТ до прототипа модели.
 - 📊 **Анализ данных Росстата**: регрессионная модель социально-экономических показателей регионов России, R² до 0.735.
 - 🏦 **Курс Python от практика из Сбера** — 8 лабораторных у бывшего руководителя направления ML в Сбербанке: от Git до FastAPI, SQLAlchemy + Alembic и MVC + Repository, с автотестами и CI.
-- 💻 **2 курсовые на C++ и Windows API**: настольные приложения без фреймворков — ресторан «зал / кухня» и хранилище документации с триграммным поиском.
+- 💻 **Два приложения на C++17 и WinAPI** — «The Бык» с заказами в PostgreSQL и DocStorage с триграммным поиском и SQLite. Для обоих есть релизы Windows x64.
 - 🚀 **7 проектов Яндекс Практикума**: Django, DRF, JWT, React, Docker, CI/CD через GitHub Actions.
 - 🗄️ **3 проекта по базам данных**: PostgreSQL, PL/pgSQL, T-SQL; администрирование SALES, SQL-отчёты и воспроизводимые замеры.
 
@@ -165,13 +165,13 @@
 </details>
 
 <details>
-<summary><strong>💻 Десктопные приложения — курсовые на C++ и Windows API</strong></summary>
+<summary><strong>💻 Десктопные приложения</strong></summary>
 
-Настольные приложения на C++17 с интерфейсом на чистом Windows API — без фреймворков и сторонних библиотек; объектно-ориентированная архитектура, UML-диаграммы, пояснительные записки по ГОСТ. Разработаны и собраны в Code::Blocks (MinGW-w64 GCC).
+Нативные приложения для Windows. У обоих есть готовая сборка x64 и воспроизводимые проверки.
 
 | Проект | Описание | Стек |
 |---|---|---|
-| [restaurant-order-system](https://github.com/DarkSwordman999/restaurant-order-system) | ресторан: обработка заказов «зал / кухня» — столы и меню, заказ от создания до подачи, очередь кухни, статусы блюд, выручка за день | C++17, Windows API, Code::Blocks |
-| [construction-doc-storage](https://github.com/DarkSwordman999/construction-doc-storage) | строительство: хранилище проектной документации — реестр документов, триграммный поиск по фрагменту и с опечатками (сходство Жаккара), сохранение и загрузка | C++17, Windows API (Unicode), Code::Blocks |
+| [The Бык](https://github.com/DarkSwordman999/restaurant-order-system) | Зал и кухня на одной PostgreSQL-базе, шесть блюд из публичного меню. После перезапуска кухня продолжает с текущего блюда. Тест двух сессий проверяет одновременную подачу и закрытие заказа с однократным начислением выручки. [Релиз](https://github.com/DarkSwordman999/restaurant-order-system/releases/latest) | C++17, WinAPI, PostgreSQL, libpq |
+| [DocStorage](https://github.com/DarkSwordman999/construction-doc-storage) | Реестр проектной документации с чертежами FHWA, SQLite и триграммным поиском с опечатками. На 10 000 синтетических карточек поиск занял 51 мс, сохранение правки ускорилось с 889 до 73 мс по медиане семи прогонов. [Релиз](https://github.com/DarkSwordman999/construction-doc-storage/releases/latest) | C++17, WinAPI Unicode, SQLite |
 
 </details>
