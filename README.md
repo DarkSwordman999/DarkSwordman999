@@ -39,7 +39,7 @@
 - 🎓 **2 проекта — основа ВКР**: СППР на машинном обучении, от обследования и ТЗ по ГОСТ до прототипа модели.
 - 📊 **Анализ данных Росстата**: регрессионная модель социально-экономических показателей регионов России, R² до 0.735.
 - 🏦 **Курс Python от практика из Сбера** — 8 лабораторных у бывшего руководителя направления ML в Сбербанке: от Git до FastAPI, SQLAlchemy + Alembic и MVC + Repository, с автотестами и CI.
-- 💻 **Два приложения на C++17 и WinAPI** — «The Бык» с заказами в PostgreSQL и DocStorage с триграммным поиском и SQLite. Для обоих есть релизы Windows x64.
+- 💻 **Два приложения на C++17 и WinAPI** — «The Бык» с заказами в PostgreSQL и DocStorage с триграммным поиском и SQLite.
 - 🚀 **7 проектов Яндекс Практикума**: Django, DRF, JWT, React, Docker, CI/CD через GitHub Actions.
 - 🗄️ **3 проекта по базам данных**: PostgreSQL, PL/pgSQL, T-SQL; администрирование SALES, SQL-отчёты и воспроизводимые замеры.
 
@@ -167,11 +167,9 @@
 <details>
 <summary><strong>💻 Десктопные приложения</strong></summary>
 
-Нативные приложения для Windows. У обоих есть готовая сборка x64 и воспроизводимые проверки.
-
 | Проект | Описание | Стек |
 |---|---|---|
-| [The Бык](https://github.com/DarkSwordman999/restaurant-order-system) | Зал и кухня на одной PostgreSQL-базе, шесть блюд из публичного меню. После перезапуска кухня продолжает с текущего блюда. Тест двух сессий проверяет одновременную подачу и закрытие заказа с однократным начислением выручки. [Релиз](https://github.com/DarkSwordman999/restaurant-order-system/releases/latest) | C++17, WinAPI, PostgreSQL, libpq |
-| [DocStorage](https://github.com/DarkSwordman999/construction-doc-storage) | Реестр проектной документации с чертежами FHWA, SQLite и триграммным поиском с опечатками. На 10 000 синтетических карточек поиск занял 51 мс, сохранение правки ускорилось с 889 до 73 мс по медиане семи прогонов. [Релиз](https://github.com/DarkSwordman999/construction-doc-storage/releases/latest) | C++17, WinAPI Unicode, SQLite |
+| [The Бык](https://github.com/DarkSwordman999/restaurant-order-system) | Один заказ от стола до подачи. Зал видит сумму, кухня — очередь и статусы блюд. PostgreSQL восстанавливает заказ после перезапуска, сохраняет исходную цену и учитывает выручку один раз. Проверено на двух одновременных сессиях. | C++17, WinAPI, PostgreSQL, libpq |
+| [DocStorage](https://github.com/DarkSwordman999/construction-doc-storage) | Реестр чертежей FHWA в SQLite. Триграммный поиск находит документ по фрагменту и с опечаткой. На 10 000 синтетических карточек поиск занял 51 мс, а сохранение правки ускорилось с 889 до 73 мс по медиане семи прогонов. | C++17, WinAPI Unicode, SQLite |
 
 </details>
