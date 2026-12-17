@@ -40,7 +40,7 @@
 - 📊 **Анализ данных Росстата**: регрессионная модель социально-экономических показателей регионов России, R² до 0.735.
 - 🏦 **Курс Python от практика из Сбера** — 8 лабораторных у бывшего руководителя направления ML в Сбербанке: от Git до FastAPI, SQLAlchemy + Alembic и MVC + Repository, с автотестами и CI.
 - 💻 **Два приложения на C++17 и WinAPI** — «The Бык» с заказами в PostgreSQL и DocStorage с триграммным поиском и SQLite.
-- 🚀 **7 проектов Яндекс Практикума**: Django, DRF, JWT, React, Docker, CI/CD через GitHub Actions.
+- 🚀 **Три проекта Яндекс Практикума** — Kittygram с Docker и CI/CD, финальный Yatube API на DRF и «Змейка» на Pygame.
 - 🗄️ **3 проекта по базам данных**: PostgreSQL, PL/pgSQL, T-SQL; администрирование SALES, SQL-отчёты и воспроизводимые замеры.
 
 </details>
@@ -118,10 +118,6 @@
 |---|---|---|
 | [kittygram-final-ad](https://github.com/DarkSwordman999/kittygram-final-ad) | fullstack-приложение в Docker, CI/CD через GitHub Actions | Django, React, Docker, GitHub Actions |
 | [api-final-yatube-ad](https://github.com/DarkSwordman999/api-final-yatube-ad) | API соцсети: посты, комментарии, группы, подписки, JWT | Django REST Framework, SimpleJWT |
-| [api_yatube](https://github.com/DarkSwordman999/api_yatube) | REST API для соцсети Yatube | Django REST Framework |
-| [django_sprint4](https://github.com/DarkSwordman999/django_sprint4) | Blogicum: регистрация, аутентификация, восстановление пароля | Django |
-| [django_sprint3](https://github.com/DarkSwordman999/django_sprint3) | Blogicum: модели, представления, шаблоны | Django |
-| [django_sprint1](https://github.com/DarkSwordman999/django_sprint1) | Blogicum: вёрстка ленты и страниц | HTML, Bootstrap 5 |
 | [the_snake](https://github.com/DarkSwordman999/the_snake) | игра «Змейка» | Pygame, pytest |
 
 </details>
