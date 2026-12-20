@@ -108,7 +108,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><strong>🏢 Enterprise ML & Application Architecture</strong></summary>
 
 | Проект | Описание | Стек |
