@@ -111,9 +111,9 @@
 <details open>
 <summary><strong>🏢 Enterprise ML & Application Architecture</strong></summary>
 
-[**1c-enterprise-ml**](https://github.com/DarkSwordman999/1c-enterprise-ml) · 1С:Предприятие · BSL · Управление торговлей
-
-Исследую, как по истории заказов выбирать клиентов для звонка. Начинаю с проверки более миллиона строк продаж Online Retail II. Следующий шаг — сравнить логистическую регрессию на BSL с простым правилом «кто дольше не покупал». В планах — встроить прогноз в работу менеджера через расширение УТ.
+| Проект | Описание | Стек |
+|---|---|---|
+| [1c-enterprise-ml](https://github.com/DarkSwordman999/1c-enterprise-ml) | Прогноз оттока покупателей в 1С на данных британского интернет-магазина Online Retail II. Внешняя обработка читает XLSX по одному листу без запуска Excel. [Сверка на реальных данных](https://github.com/DarkSwordman999/1c-enterprise-ml/blob/main/docs/results.md) подтвердила объём обоих листов — 525 461 и 541 910 строк. Следующий этап — выделить повторные покупки и измерить интервалы между заказами. | 1С:Предприятие 8.5, BSL, XML, ZIP |
 
 </details>
 
