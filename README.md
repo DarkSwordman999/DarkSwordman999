@@ -108,6 +108,15 @@
 
 </details>
 
+<details open>
+<summary><strong>🏢 Enterprise ML & Application Architecture</strong></summary>
+
+[**1c-enterprise-ml**](https://github.com/DarkSwordman999/1c-enterprise-ml) · 1С:Предприятие · BSL · Управление торговлей
+
+Исследую, как по истории заказов выбирать клиентов для звонка. Начинаю с проверки более миллиона строк продаж Online Retail II. Следующий шаг — сравнить логистическую регрессию на BSL с простым правилом «кто дольше не покупал». В планах — встроить прогноз в работу менеджера через расширение УТ.
+
+</details>
+
 <details>
 <summary><strong>⚙️ Backend</strong></summary>
 
