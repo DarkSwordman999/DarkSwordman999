@@ -26,14 +26,17 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
+**[🏦 Кредитный скоринг](https://github.com/DarkSwordman999/credit-scoring-dss)**　·　**[🌷 ФлораПлан](https://github.com/DarkSwordman999/flower-demand-planning)**　·　**[🚕 TAXI-db](https://github.com/DarkSwordman999/TAXI-db)**
+
 </div>
 
 <details>
 <summary><strong>⚡ Коротко</strong></summary>
 
-- 🌷 **ФлораПлан** — информационная система планирования закупок и продаж цветов: FastAPI + React, PostgreSQL, Docker, прогноз спроса, автотесты от модульных до нагрузочных, релиз для Windows.
+- 🏦 **[Кредитный скоринг](https://github.com/DarkSwordman999/credit-scoring-dss)** — андеррайтер видит вероятность дефолта, рекомендованные условия кредита и вклад каждого фактора в оценку.
+- 🌷 **[ФлораПлан](https://github.com/DarkSwordman999/flower-demand-planning)** — прогноз спроса на **14 дней**, расчёт заказа поставщику и подсказки, какие цветы пора уценить.
 - 🎓 **VUZ-db** — аналитика успеваемости на обезличенных данных Open University: 10,7 млн записей активности, когортный отчёт в PostgreSQL, `./help`, GUI и проверенный экспорт CSV.
-- 🚕 **TAXI-db** — реальные поездки такси Чикаго в PostgreSQL: загрузка из открытого API, SQL-отчёты, GUI, автотесты и замер индекса на 730 000 поездках.
+- 🚕 **[TAXI-db](https://github.com/DarkSwordman999/TAXI-db)** — аналитика **730 000 поездок** такси Чикаго в PostgreSQL. Индекс по дате [ускорил дневной отчёт примерно в 176 раз](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md).
 - 🤖 **Дообучение LLM**: датасет Visual Prolog из 6 источников и LoRA-адаптер для Qwen2.5-Coder.
 - 📜 **Сертификат Минцифры: PostgreSQL, продвинутый уровень** — Национальная система оценки ИТ-компетенций, действителен до 22.06.2027, подписан электронной подписью Минцифры России.
 - 🎓 **2 проекта — основа ВКР**: СППР на машинном обучении, от обследования и ТЗ по ГОСТ до прототипа модели.
@@ -83,8 +86,8 @@
 
 | Проект | Описание | Стек |
 |---|---|---|
-| [credit-scoring-dss](https://github.com/DarkSwordman999/credit-scoring-dss) | СППР оценки кредитоспособности физических лиц: стоп-факторы, долговая нагрузка, вероятность дефолта (PD), объяснение факторов; прототип сравнивает логистическую регрессию и градиентный бустинг | Python, pandas, scikit-learn, IDEF0, UML |
-| [flower-demand-planning](https://github.com/DarkSwordman999/flower-demand-planning) | ФлораПлан — планирование закупок и продаж цветов: партионный учёт по срокам (FEFO), прогноз спроса с квантилями P50 / P80 / P95, заказ поставщику по модели «продавца газет», уценка. От обследования и ТЗ по ГОСТ до работающей системы: веб-интерфейс, Docker, автотесты (pytest, Playwright, Locust) в GitHub Actions, релиз для Windows; в ветке `ml` — прогноз на градиентном бустинге | Python, FastAPI, React, TypeScript, PostgreSQL, Docker, IDEF0, UML |
+| [Кредитный скоринг](https://github.com/DarkSwordman999/credit-scoring-dss) | Система помогает банку рассмотреть заявку от проверки кредитной истории до решения комитета. Экспертная карта оценивает риск по **14 характеристикам** и объясняет, что повысило или снизило балл. В [ветке ml](https://github.com/DarkSwordman999/credit-scoring-dss/tree/ml) сравниваются логистическая регрессия и градиентный бустинг. | Python, FastAPI, PostgreSQL, React, TypeScript, Docker |
+| [ФлораПлан](https://github.com/DarkSwordman999/flower-demand-planning) | Система прогнозирует спрос по магазинам и рассчитывает заказ с учётом остатков, сроков реализации и упаковки. В [симуляции за 84 дня](https://github.com/DarkSwordman999/flower-demand-planning/blob/main/docs/RENDER_ROLE_RUN.md) для одного товара в одной точке дефицит снизился **с 41 до 36 единиц**. В [ветке ml](https://github.com/DarkSwordman999/flower-demand-planning/tree/ml) — прототип на градиентном бустинге. | Python, FastAPI, statsmodels, PostgreSQL, React, TypeScript, Docker |
 
 </details>
 
@@ -140,7 +143,7 @@
 |---|---|---|
 | [SALES](https://github.com/DarkSwordman999/SALES) | Розничные продажи и остатки в PostgreSQL: 125 751 строка продаж и возвратов, 284 755 строк остатков. [Сквозная проверка](https://github.com/DarkSwordman999/SALES/blob/main/docs/setup.md#сквозной-сценарий) загружает архив, сверяет SQL-отчёты и проверяет продажу последней единицы с двух касс. Восстановление со сверкой, перенос в SQL Server и замеры индексов на 2 млн строк. | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
 | [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | Обезличенные данные Open University: 32 593 зачисления и 10,7 млн записей активности. [Графики OULAD](https://github.com/DarkSwordman999/VUZ-db#oulad-в-графиках) показывают исходы и активность. Когортный отчёт за первые четыре недели: 5,43 с прямого расчёта и 0,099 мс чтения после материализации. Транзакционный импорт, GUI и автотест экспорта CSV. | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
-| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Реальные поездки Чикаго: ежедневный сбор из открытого API, загрузка в PostgreSQL, SQL-аналитика и настольные отчёты. [Замер индекса по дате](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) на 730 000 поездках: 168,570 → 0,956 мс. Автотесты в GitHub Actions. | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
+| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Ежедневная загрузка из открытого API Чикаго, SQL-отчёты, карта поездок и настольное приложение. На копии из **730 000 поездок** индекс по дате сократил [медианное время дневного отчёта](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) **со 168,570 до 0,956 мс**. | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
 
 </details>
 
