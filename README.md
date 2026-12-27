@@ -157,14 +157,11 @@
 
 | № | Репозиторий | Что сделано | Технологии |
 |---|---|---|---|
-| 1 | [lab1_Git](https://github.com/DarkSwordman999/lab1_Git) | консольный Todo List; ветки `main` / `develop`, слияния, работа с GitHub | Git, GitHub |
-| 2 | [lab2_Python](https://github.com/DarkSwordman999/lab2_Python) | структурное программирование: словарь квадратов, Фибоначчи, переворот строки, сериализация в JSON, консольное меню | Python, json, unittest |
-| 3 | [lab3_OOP](https://github.com/DarkSwordman999/lab3_OOP) | ООП: класс-итератор `FloatRange`, «Студент», счётчик, система заказов «Товар — Корзина — Заказ»; разработка по TDD | Python, unittest — 37 тестов |
-| 4 | [lab4_Functional](https://github.com/DarkSwordman999/lab4_Functional) | функциональный стиль: `map` / `filter`, декоратор замера времени, собственный `reduce`, каррирование | Python, functools, unittest |
-| 5 | [lab5_GUI](https://github.com/DarkSwordman999/lab5_GUI) | графические интерфейсы: окна на Tkinter и PyQt5, диалог выбора файла, локальный чат, игра «Кликер» с сохранением прогресса | Tkinter, PyQt5, unittest |
 | 6 | [lab6_Web](https://github.com/DarkSwordman999/lab6_Web) | веб-приложение: REST API задач, страницы на Jinja2, регистрация и вход (хеширование паролей, подписанные токены), Swagger | FastAPI, Pydantic, Jinja2, pytest — 37 тестов |
 | 7 | [lab7_Databases](https://github.com/DarkSwordman999/lab7_Databases) | учёт студентов, курсов и оценок: sqlite3, JOIN-отчёты, ORM-модель, 4 миграции схемы | sqlite3, SQLAlchemy, Alembic, pytest — 32 теста |
 | 8 | [lab8_Ecosystem](https://github.com/DarkSwordman999/lab8_Ecosystem) | Booktracker — учёт прочитанных книг с подгрузкой по ISBN из Open Library; архитектура MVC, слой сервисов, шаблон Repository | Poetry, requests, argparse, pytest — 44 теста |
+
+Лабораторные работы 1–5 удалены из публичного списка за неимением практической пользы.
 
 </details>
 
