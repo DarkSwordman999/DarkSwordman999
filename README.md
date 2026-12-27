@@ -26,8 +26,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-**[🏦 Кредитный скоринг](https://github.com/DarkSwordman999/credit-scoring-dss)**　·　**[🌷 ФлораПлан](https://github.com/DarkSwordman999/flower-demand-planning)**　·　**[🚕 TAXI-db](https://github.com/DarkSwordman999/TAXI-db)**
-
 </div>
 
 <details>
