@@ -1,97 +1,55 @@
 <div align="center">
 
-# Привет! Я Владислав 👋
+<img width="100%" src="profile/banner.svg" alt="DarkSwordman999 | Backend · Databases · Applied ML" />
+
+![Build systems that make data useful. Design databases that hold up under load. Turn models into practical decisions.](profile/typing.svg)
+
+**Владислав · Python-разработчик · ТулГУ (ИПМКН)**
 
 **Русский** · [English](README.en.md)
 
-![Анимированная надпись: от данных к работающим системам](profile/typing-ru.gif)
-
-**Python-разработчик · базы данных · машинное обучение**
-
-Студент ТулГУ (ИПМКН). Пишу backend на FastAPI и Django и интерфейсы на React + TypeScript, проектирую базы данных в PostgreSQL и MS SQL Server, готовлю ВКР по системам поддержки принятия решений на машинном обучении, дообучаю языковые модели.
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![statsmodels](https://img.shields.io/badge/statsmodels-4051B5)
-<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![MS SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
 </div>
-
----
-
-## 🧭 Направления, которые развиваю
-
-```mermaid
-mindmap
-  root((Инженерия ПО))
-    Backend
-      Python
-      FastAPI / Django
-      REST API
-    Data Engineering
-      PostgreSQL
-      MS SQL Server
-      ETL и SQL-аналитика
-    Applied ML
-      Кредитный риск
-      Прогноз спроса
-      LLM / LoRA
-    Desktop
-      C++17
-      WinAPI
-      SQLite
-    Интеграции
-      1С Предприятие
-      ERP
-      Системы СППР
-    Инфраструктура
-      Docker
-      Git
-      CI/CD и тесты
-```
-
-## 📊 Статистика GitHub
-
-<div align="center">
-
-<img width="48%" src="profile/stats-ru.svg" alt="Репозитории, подписчики, звёзды, вклады и серии дней" />
-<img width="48%" src="profile/languages-ru.svg" alt="Доля языков в публичных non-fork репозиториях" />
-
-</div>
-
-## 📈 Активность и змейка
-
-![Публичный календарь активности за 365 дней](profile/activity-ru.svg)
-
-![Красная змейка по реальному календарю вкладов](profile/contribution-snake.gif)
-
-Снимок публичных данных GitHub с указанной датой; [методика и обновление](profile/) · [актуальный календарь](https://github.com/DarkSwordman999).
 
 ---
 
 <details open>
-<summary><strong>⚡ Коротко</strong></summary>
+<summary><strong>⚡ Коротко обо мне</strong></summary>
 
-**Python Backend и Data Engineering · прикладной ML**
+Разрабатываю прикладные информационные системы: от проектирования базы данных и backend до пользовательского интерфейса, ML-модели и развёртывания. Учусь в ТулГУ (ИПМКН), исследую системы поддержки принятия решений.
 
-- **Две работающие СППР:** CreditDSS и FloraPlan, от бизнес-логики и API до интерфейса и развёртывания.
-- **Большие реальные данные:** 10,7 млн записей активности в VUZ-db; 730 тыс. поездок в TAXI-db; воспроизводимые SQL-замеры.
-- **Инженерный подход:** продвинутый сертификат PostgreSQL, транзакции, автотесты, CI/CD и документированные проверки.
+- **Backend и fullstack:** Python, FastAPI, Django, React, TypeScript. CreditDSS и FloraPlan — две работающие СППР с Web-интерфейсом, ролями пользователей, API и журналами аудита.
+- **Data Engineering и SQL:** PostgreSQL (сертификат продвинутого уровня), MS SQL Server, транзакции, ETL, индексы и оптимизация запросов. VUZ-db — 10,7 млн записей активности; TAXI-db — 852 тыс. реальных поездок, SQL-аналитика и GUI.
+- **Прикладной ML:** кредитный риск, прогноз спроса, анализ социально-экономических данных и дообучение LLM для Visual Prolog. Сравниваю модели на реальных данных, проверяю метрики и явно фиксирую ограничения.
+- **Системная разработка:** два нативных Windows-приложения на C++17/WinAPI, расширение 1С с локальной моделью ML; автоматические тесты, воспроизводимые сборки и CI/CD.
+
+</details>
+
+<details>
+<summary><strong>📊 Статистика GitHub</strong></summary>
+
+![Статистика GitHub: вклады, текущая и рекордная серии, репозитории и звёзды](profile/stats-ru.svg)
+
+[![Языки репозиториев — нажмите, чтобы увидеть все](profile/languages-ru.svg)](profile/languages-all-ru.svg)
+
+<details>
+<summary>Все языки репозиториев</summary>
+
+![Все языки](profile/languages-all-ru.svg)
+
+</details>
+
+### Календарь активности
+
+![Анимированный календарь активности](profile/snake-ru.svg)
+
+</details>
+
+<details>
+<summary><strong>🛠 Технологический стек и направления</strong></summary>
+
+![Основной технологический стек](profile/stack-ru.svg)
+
+![Карта инженерных направлений](profile/skills-ru.svg)
 
 </details>
 
@@ -190,7 +148,7 @@ mindmap
 |---|---|---|
 | [SALES](https://github.com/DarkSwordman999/SALES) | Розничные продажи и остатки в PostgreSQL: 125 751 строка продаж и возвратов, 284 755 строк остатков. [Сквозная проверка](https://github.com/DarkSwordman999/SALES/blob/main/docs/setup.md#сквозной-сценарий) загружает архив, сверяет SQL-отчёты и проверяет продажу последней единицы с двух касс. Восстановление со сверкой, перенос в SQL Server и замеры индексов на 2 млн строк. | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
 | [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | Обезличенные данные Open University: 32 593 зачисления и 10,7 млн записей активности. [Графики OULAD](https://github.com/DarkSwordman999/VUZ-db#oulad-в-графиках) показывают исходы и активность. Когортный отчёт за первые четыре недели: 5,43 с прямого расчёта и 0,099 мс чтения после материализации. Транзакционный импорт, GUI и автотест экспорта CSV. | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
-| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Ежедневная загрузка из открытого API Чикаго, SQL-отчёты, карта поездок и настольное приложение. На копии из **730 000 поездок** индекс по дате сократил [медианное время дневного отчёта](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) **со 168,570 до 0,956 мс**. | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
+| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Ежедневная загрузка из открытого API Чикаго, SQL-отчёты, карта поездок и настольное приложение. На актуальном наборе из **852 000 поездок** B-tree сократил [медиану дневного отчёта](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md#b-tree-и-brin-на-актуальном-наборе) с 52,108 до 0,422 мс; BRIN — до 0,789 мс. | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
 
 </details>
 

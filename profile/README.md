@@ -1,20 +1,17 @@
-# Статистика профиля / Profile statistics
+# Данные и визуал профиля / Profile visuals
 
-Карточки и календарь — оригинальные SVG из публичных данных GitHub, без сторонних счётчиков и без автоматических коммитов, которые могли бы искажать активность.
+Оригинальные SVG-карточки из публичных данных GitHub. Все доли языков рассчитаны по байтам исходного кода публичных non-fork репозиториев владельца. Текущая и рекордная серии относятся к последним 365 дням; незавершённый нулевой день не обрывает вчерашнюю серию. Календарь содержит точное публично видимое число вкладов на каждую дату. Анимации надписи и змейки используют CSS внутри SVG, без JavaScript, GIF и стороннего сервиса генерации.
 
-- Данные профиля: публичные репозитории владельца, число подписчиков, сумма звёзд всех его публичных репозиториев и байты языков публичных non-fork репозиториев. При первоначальном снимке эти агрегаты получены запросом к официальному GraphQL API GitHub; `scripts/update_profile.py` может обновить их через публичный REST API.
-- Календарь: точные публично видимые дневные вклады GitHub за последние 365 дней; серия считается по дням с вкладом. Если текущий день ещё не закончился и равен нулю, текущая серия отсчитывается до вчерашнего дня. Рекорд рассчитан в этом же периоде, не за всю жизнь аккаунта.
-- Дата снимка указана на карточке. Актуальный публичный график: [профиль GitHub](https://github.com/DarkSwordman999).
-- Змейка — анимация реальных ячеек календаря. Она не создаёт вкладов и не меняет статистику.
-
-Обновление вручную, из корня репозитория:
+Генератор проверяет все 365 календарных дат, значения и полноту результата. GitHub Actions обновляет SVG-артефакты на Pages ежедневно; при сбое не публикуются неполные данные. Обновления не создают искусственных коммитов и не влияют на вклад.
 
 ```bash
 python scripts/update_profile.py
-python -m pip install Pillow
-python scripts/render_animations.py
+# Для воспроизведения из существующего снимка:
+python scripts/update_profile.py --snapshot profile/snapshot.json
 ```
 
-При ограничении публичного API можно использовать read-only `GITHUB_TOKEN` как переменную окружения; токен не сохраняется в файлах. По ошибке сбора новый снимок не публикуется. После проверки можно отдельно зафиксировать изменившиеся файлы.
+Переменная окружения `GITHUB_TOKEN` необязательна локально, в CI используется встроенный read-only токен для публичных данных.
 
-The cards and calendar use only public GitHub data. Language percentages measure code bytes in public non-fork repositories, rather than a count of languages or repositories. Streaks cover the trailing 365 days. The assets are dated snapshots, not artificially boosted live counters. Run the above commands to refresh; the snake visualizes the same verified calendar.
+Public GitHub data only; languages are measured by code bytes in public non-fork repositories, streaks cover the trailing 365 days. The calendar animates via CSS inside SVG. The scheduled deployment refreshes assets without creating contribution-inflating commits. Failed refreshes leave the previous working deployment intact.
+
+Technology icons are sourced from [Simple Icons](https://github.com/simple-icons/simple-icons) ([CC0 license](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md)); brand marks belong to their respective owners.

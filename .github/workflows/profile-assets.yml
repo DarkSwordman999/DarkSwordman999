@@ -1,0 +1,46 @@
+name: Refresh public profile assets
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'profile/**'
+      - '.github/workflows/profile-assets.yml'
+  schedule:
+    - cron: '24 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: profile-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh verified public data
+        run: python scripts/update_profile.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Prepare public SVGs
+        run: |
+          mkdir -p dist/profile
+          cp profile/*.svg dist/profile/
+          cp profile/snapshot.json dist/profile/
+          printf '<!doctype html><meta charset="utf-8"><title>GitHub profile assets</title><p><a href="https://github.com/DarkSwordman999">GitHub profile</a></p>' > dist/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Deploy fresh assets
+        id: deployment
+        uses: actions/deploy-pages@v4

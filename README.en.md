@@ -1,97 +1,55 @@
 <div align="center">
 
-# Hi, I'm Vladislav 👋
+<img width="100%" src="profile/banner.svg" alt="DarkSwordman999 | Backend · Databases · Applied ML" />
+
+![Build systems that make data useful. Design databases that hold up under load. Turn models into practical decisions.](profile/typing.svg)
+
+**Vladislav · Python developer · Tula State University (IAMCS)**
 
 [Русский](README.md) · **English**
 
-![Animated introduction: from data to working systems](profile/typing-en.gif)
-
-**Python developer · databases · machine learning**
-
-Student at Tula State University (Institute of Applied Mathematics and Computer Science). I build backend applications with FastAPI and Django, React + TypeScript interfaces, and PostgreSQL/MS SQL Server databases. My thesis projects explore machine-learning decision support systems, and I also fine-tune language models.
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![statsmodels](https://img.shields.io/badge/statsmodels-4051B5)
-<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![MS SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
 </div>
-
----
-
-## 🧭 Areas I am developing
-
-```mermaid
-mindmap
-  root((Software Engineering))
-    Backend
-      Python
-      FastAPI / Django
-      REST APIs
-    Data Engineering
-      PostgreSQL
-      MS SQL Server
-      ETL and SQL analytics
-    Applied ML
-      Credit risk
-      Demand forecasting
-      LLM / LoRA
-    Desktop
-      C++17
-      WinAPI
-      SQLite
-    Integration
-      1C Enterprise
-      ERP
-      Decision support
-    Infrastructure
-      Docker
-      Git
-      CI/CD and tests
-```
-
-## 📊 GitHub statistics
-
-<div align="center">
-
-<img width="48%" src="profile/stats-en.svg" alt="Repositories, followers, stars, contributions and streaks" />
-<img width="48%" src="profile/languages-en.svg" alt="Code language shares across public non-fork repositories" />
-
-</div>
-
-## 📈 Contribution activity & snake
-
-![Public contribution calendar for 365 days](profile/activity-en.svg)
-
-![Red contribution snake on the real GitHub calendar](profile/contribution-snake.gif)
-
-A dated snapshot of public GitHub data: [methodology and refresh](profile/) · [live GitHub profile](https://github.com/DarkSwordman999).
 
 ---
 
 <details open>
 <summary><strong>⚡ At a glance</strong></summary>
 
-**Python backend and data engineering · applied ML**
+I build applied information systems from database design and backend to UI, ML models and deployment. I study at Tula State University and research decision support systems.
 
-- **Two working decision-support applications:** CreditDSS and FloraPlan, from business logic and APIs to UI and deployment.
-- **Real data at scale:** 10.7 million activity records in VUZ-db, 730,000 taxi rides in TAXI-db, and reproducible SQL benchmarks.
-- **Engineering discipline:** advanced PostgreSQL certification, transactions, automated tests, CI/CD and documented verification.
+- **Backend and fullstack:** Python, FastAPI, Django, React and TypeScript. CreditDSS and FloraPlan are two working decision-support applications with web interfaces, roles, APIs and audit logs.
+- **Data engineering and SQL:** PostgreSQL (advanced competency certificate), SQL Server, transactions, ETL, indexing and query optimization. VUZ-db contains 10.7 million activity records; TAXI-db analyzes 852,000 actual rides in a desktop GUI.
+- **Applied ML:** credit risk, demand forecasting, socioeconomic analysis and LLM fine-tuning for Visual Prolog. I compare models on real datasets, validate metrics and document limitations.
+- **Systems development:** two native C++17/WinAPI Windows applications, a 1C extension with local ML, automated tests, reproducible builds and CI/CD.
+
+</details>
+
+<details>
+<summary><strong>📊 GitHub statistics</strong></summary>
+
+![GitHub statistics: contributions, current and longest streak, repositories and stars](profile/stats-en.svg)
+
+[![Repository languages — click to see all](profile/languages-en.svg)](profile/languages-all-en.svg)
+
+<details>
+<summary>All repository languages</summary>
+
+![All repository languages](profile/languages-all-en.svg)
+
+</details>
+
+### Contribution calendar
+
+![Animated contribution calendar](profile/snake-en.svg)
+
+</details>
+
+<details>
+<summary><strong>🛠 Tech stack and engineering map</strong></summary>
+
+![Core technologies](profile/stack-en.svg)
+
+![Engineering map](profile/skills-en.svg)
 
 </details>
 
@@ -169,7 +127,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 |---|---|---|
 | [SALES](https://github.com/DarkSwordman999/SALES) | Retail sales and stock in PostgreSQL: 125,751 sale and return rows, 284,755 stock rows. End-to-end data import and report checks, competing sales of the last unit from two cash registers, recovery validation, SQL Server migration and index benchmarks on two million rows. | PostgreSQL, PL/pgSQL, T-SQL, C, C#, Python, PowerShell |
 | [VUZ-db](https://github.com/DarkSwordman999/VUZ-db) | 32,593 enrollments and 10.7 million activity records from OULAD. The four-week cohort report took 5.43 seconds for direct computation and 0.099 ms after materialization. Transactional import, desktop reports and tested CSV export. | PostgreSQL, SQL, Python, Tkinter, GitHub Actions |
-| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Chicago open-data API, analytical SQL reports, charts, interactive desktop application. [Date index benchmark](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md) on 730,000 rides: 168.570 ms to 0.956 ms median. | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
+| [TAXI-db](https://github.com/DarkSwordman999/TAXI-db) | Chicago open-data API, analytical SQL reports, charts, interactive desktop application. [Date index benchmark](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md#b-tree-и-brin-на-актуальном-наборе) on 852,000 rides: 52.108 ms sequential, 0.422 ms B-tree and 0.789 ms BRIN median. | PostgreSQL, PL/pgSQL, Python, GitHub Actions |
 
 ### Python course taught by an industry practitioner
 

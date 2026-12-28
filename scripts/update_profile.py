@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import argparse
 import collections
-import html
 import json
 import os
 import re
@@ -18,17 +17,11 @@ from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
+import profile_design as design
+
 ACCOUNT = "DarkSwordman999"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "profile"
-BG = "#0d1117"
-PANEL = "#15191f"
-BORDER = "#30363d"
-TEXT = "#f0f3f6"
-MUTED = "#9ca7b6"
-ACCENT = "#f07575"
-LEVELS = ["#20252c", "#552126", "#823038", "#b5434b", "#f07575"]
-LANG_COLORS = ["#f26f70", "#ac3540", "#ffac91", "#7e272e", "#d2b1aa", "#747981", "#46161b"]
 
 
 def fetch(url, *, as_json=False):
@@ -128,105 +121,17 @@ def public_metrics():
             "language_bytes":dict(langs.most_common())}
 
 
-def streaks(days):
-    longest = current = 0
-    run = 0
-    for v in days.values():
-        run = run + 1 if v["count"] else 0
-        longest = max(longest, run)
-    values = list(days.values())
-    # A still-open current day with zero does not break yesterday's streak.
-    if values and values[-1]["count"] == 0:
-        values.pop()
-    for v in reversed(values):
-        if not v["count"]:
-            break
-        current += 1
-    return current, longest
-
-
-def text(x, y, value, *, size=13, fill=TEXT, weight=400, anchor="start"):
-    return f'<text x="{x}" y="{y}" fill="{fill}" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{html.escape(str(value))}</text>'
-
-
-def rect(x,y,w,h,fill=PANEL,stroke=BORDER,rx=10):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}"/>'
-
-
-def svg(w,h,body, title):
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{html.escape(title)}</title>{body}</svg>\n'
-
-
-def stats_svg(data, ru):
-    d=data["days"]; current,longest=streaks(d); total=sum(v["count"] for v in d.values())
-    pairs=[("Публичные репозитории" if ru else "Public repositories",data["public_repos"]),
-           ("Вклады за 365 дней" if ru else "Contributions · 365 days",total),
-           ("Подписчики" if ru else "Followers",data["followers"]),
-           ("Звёзды репозиториев" if ru else "Repository stars",data["stars"]),
-           ("Текущая серия · дни" if ru else "Current streak · days",current),
-           ("Рекордная серия · дни" if ru else "Longest streak · days",longest)]
-    parts=[rect(0.5,0.5,447,222,BG),text(20,30,"Статистика GitHub" if ru else "GitHub statistics",size=19,weight=700),
-           '<rect x="20" y="40" width="70" height="3" rx="1.5" fill="#f07575"/>']
-    for i,(label,v) in enumerate(pairs):
-        x=22+(i%2)*213; y=66+(i//2)*50
-        parts.extend([text(x,y,label,size=12,fill=MUTED),text(x,y+25,f"{v:,}".replace(","," ") if ru else f"{v:,}",size=24,fill=ACCENT,weight=700)])
-    parts.append(text(428,209,("Снимок " if ru else "Snapshot ")+data["as_of"],size=10,fill=MUTED,anchor="end"))
-    return svg(448,224,"".join(parts),"GitHub statistics")
-
-
-def languages_svg(data, ru):
-    langs=sorted(data["language_bytes"].items(),key=lambda x:-x[1])
-    total=sum(v for _,v in langs)
-    shown=langs[:5]
-    if len(langs)>5:
-        shown.append(("Другие" if ru else "Other",sum(v for _,v in langs[5:])))
-    parts=[rect(0.5,0.5,447,222,BG),
-           text(20,30,"Языки репозиториев" if ru else "Top languages",size=19,weight=700),
-           '<rect x="20" y="40" width="70" height="3" rx="1.5" fill="#f07575"/>']
-    # Segment bar uses source code bytes, not a count of the repositories.
-    x=20; width=407
-    for i,(lang,n) in enumerate(shown):
-        w=width*n/total if total else 0
-        parts.append(f'<rect x="{x:.3f}" y="57" width="{w:.3f}" height="12" fill="{LANG_COLORS[i]}"/>')
-        x+=w
-    for i,(lang,n) in enumerate(shown):
-        x=22+(i%2)*211; y=91+(i//2)*32
-        parts.append(f'<circle cx="{x+5}" cy="{y-4}" r="5" fill="{LANG_COLORS[i]}"/>')
-        parts.append(text(x+16,y,f"{lang} · {n/total*100:.1f}%" if total else lang,size=13))
-    parts.append(text(20,207,"Доля байтов кода · публичные non-fork" if ru else "Code bytes · public non-fork repositories",size=11,fill=MUTED))
-    return svg(448,224,"".join(parts),"Top languages")
-
-
-def positions(days):
-    start=date.fromisoformat(next(iter(days)))
-    start-=timedelta(days=(start.weekday()+1)%7)
-    return {day:((date.fromisoformat(day)-start).days//7,(date.fromisoformat(day)-start).days%7) for day in days}
-
-
-def activity_svg(data,ru):
-    days=data["days"];pos=positions(days);total=sum(v["count"] for v in days.values())
-    parts=[rect(0.5,0.5,907,187,BG),
-           text(20,30,"Календарь вкладов" if ru else "Contribution activity",size=19,weight=700),
-           text(887,30,f"{total} "+("вкладов за 365 дней" if ru else "contributions in 365 days"),size=12,fill=MUTED,anchor="end"),
-           '<rect x="20" y="40" width="70" height="3" rx="1.5" fill="#f07575"/>']
-    # Use the exact public GitHub calendar level for each day, not invented intensities.
-    for day,(col,row) in pos.items():
-        v=days[day]; x=34+16*col;y=52+15*row
-        parts.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="2" fill="{LEVELS[v["level"]]}"><title>{day}: {v["count"]}</title></rect>')
-    parts.append(text(20,174,("Период: " if ru else "Period: ")+next(iter(days))+" – "+next(reversed(days)),size=10,fill=MUTED))
-    parts.append(text(752,174,"Меньше" if ru else "Less",size=10,fill=MUTED,anchor="end"))
-    for i,c in enumerate(LEVELS):
-        parts.append(f'<rect x="{760+12*i}" y="164" width="9" height="9" rx="2" fill="{c}"/>')
-    parts.append(text(887,174,"Больше" if ru else "More",size=10,fill=MUTED,anchor="end"))
-    return svg(908,188,"".join(parts),"Contribution activity")
-
-
 def render(data):
     OUT.mkdir(exist_ok=True)
+    (OUT/"banner.svg").write_text(design.banner(),encoding="utf-8")
+    (OUT/"typing.svg").write_text(design.typing(),encoding="utf-8")
     for ru,locale in ((True,"ru"),(False,"en")):
-        (OUT/f"stats-{locale}.svg").write_text(stats_svg(data,ru),encoding="utf-8")
-        (OUT/f"languages-{locale}.svg").write_text(languages_svg(data,ru),encoding="utf-8")
-        (OUT/f"activity-{locale}.svg").write_text(activity_svg(data,ru),encoding="utf-8")
+        (OUT/f"stats-{locale}.svg").write_text(design.stats(data,ru),encoding="utf-8")
+        (OUT/f"languages-{locale}.svg").write_text(design.languages(data,ru),encoding="utf-8")
+        (OUT/f"languages-all-{locale}.svg").write_text(design.languages(data,ru,True),encoding="utf-8")
+        (OUT/f"snake-{locale}.svg").write_text(design.snake(data,ru),encoding="utf-8")
+        (OUT/f"skills-{locale}.svg").write_text(design.graph(ru),encoding="utf-8")
+        (OUT/f"stack-{locale}.svg").write_text(design.tech_stack(ru,OUT/"icons"),encoding="utf-8")
     (OUT/"snapshot.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 
@@ -248,7 +153,7 @@ def main():
     if any(v["level"] not in range(5) or v["count"]<0 for v in data["days"].values()):
         raise ValueError("Invalid contribution levels")
     render(data)
-    print("Public statistics",data["as_of"],sum(x["count"] for x in data["days"].values()),streaks(data["days"]),data["public_repos"])
+    print("Public statistics",data["as_of"],sum(x["count"] for x in data["days"].values()),design.streaks(data["days"]),data["public_repos"])
 
 
 if __name__=="__main__":
