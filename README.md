@@ -2,6 +2,10 @@
 
 # Привет! Я Владислав 👋
 
+**Русский** · [English](README.en.md)
+
+![Анимированная надпись: от данных к работающим системам](profile/typing-ru.gif)
+
 **Python-разработчик · базы данных · машинное обучение**
 
 Студент ТулГУ (ИПМКН). Пишу backend на FastAPI и Django и интерфейсы на React + TypeScript, проектирую базы данных в PostgreSQL и MS SQL Server, готовлю ВКР по системам поддержки принятия решений на машинном обучении, дообучаю языковые модели.
@@ -27,6 +31,58 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 </div>
+
+---
+
+## 🧭 Направления, которые развиваю
+
+```mermaid
+mindmap
+  root((Инженерия ПО))
+    Backend
+      Python
+      FastAPI / Django
+      REST API
+    Data Engineering
+      PostgreSQL
+      MS SQL Server
+      ETL и SQL-аналитика
+    Applied ML
+      Кредитный риск
+      Прогноз спроса
+      LLM / LoRA
+    Desktop
+      C++17
+      WinAPI
+      SQLite
+    Интеграции
+      1С Предприятие
+      ERP
+      Системы СППР
+    Инфраструктура
+      Docker
+      Git
+      CI/CD и тесты
+```
+
+## 📊 Статистика GitHub
+
+<div align="center">
+
+<img width="48%" src="profile/stats-ru.svg" alt="Репозитории, подписчики, звёзды, вклады и серии дней" />
+<img width="48%" src="profile/languages-ru.svg" alt="Доля языков в публичных non-fork репозиториях" />
+
+</div>
+
+## 📈 Активность и змейка
+
+![Публичный календарь активности за 365 дней](profile/activity-ru.svg)
+
+![Красная змейка по реальному календарю вкладов](profile/contribution-snake.gif)
+
+Снимок публичных данных GitHub с указанной датой; [методика и обновление](profile/) · [актуальный календарь](https://github.com/DarkSwordman999).
+
+---
 
 <details>
 <summary><strong>⚡ Коротко</strong></summary>
@@ -84,8 +140,8 @@
 
 | Проект | Описание | Стек |
 |---|---|---|
-| [Кредитный скоринг](https://github.com/DarkSwordman999/credit-scoring-dss) | Система помогает банку рассмотреть заявку от проверки кредитной истории до решения комитета. Экспертная карта оценивает риск по **14 характеристикам** и объясняет, что повысило или снизило балл. В [ветке ml](https://github.com/DarkSwordman999/credit-scoring-dss/tree/ml) сравниваются логистическая регрессия и градиентный бустинг. | Python, FastAPI, PostgreSQL, React, TypeScript, Docker |
-| [ФлораПлан](https://github.com/DarkSwordman999/flower-demand-planning) | Система прогнозирует спрос по магазинам и рассчитывает заказ с учётом остатков, сроков реализации и упаковки. В [симуляции за 84 дня](https://github.com/DarkSwordman999/flower-demand-planning/blob/main/docs/RENDER_ROLE_RUN.md) для одного товара в одной точке дефицит снизился **с 41 до 36 единиц**. В [ветке ml](https://github.com/DarkSwordman999/flower-demand-planning/tree/ml) — прототип на градиентном бустинге. | Python, FastAPI, statsmodels, PostgreSQL, React, TypeScript, Docker |
+| [Кредитный скоринг](https://github.com/DarkSwordman999/credit-scoring-dss) | Система помогает банку рассмотреть заявку от проверки кредитной истории до решения комитета. Экспертная карта оценивает риск по **14 характеристикам** и объясняет, что повысило или снизило балл. Исследовательские модели и сравнение метрик в main, промышленная валидация требует целевых банковских данных. [Демо](https://creditdss-demo.onrender.com). | Python, FastAPI, PostgreSQL, React, TypeScript, Docker |
+| [ФлораПлан](https://github.com/DarkSwordman999/flower-demand-planning) | Система прогнозирует спрос по магазинам и рассчитывает заказ с учётом остатков, сроков реализации и упаковки. В [симуляции за 84 дня](https://github.com/DarkSwordman999/flower-demand-planning/blob/main/docs/RENDER_ROLE_RUN.md) для одного товара в одной точке дефицит снизился **с 41 до 36 единиц**. Исследования прогнозирования в main; оптовые данные не заменяют собственную розницу. [Демо](https://floraplan-demo.onrender.com). | Python, FastAPI, statsmodels, PostgreSQL, React, TypeScript, Docker |
 
 </details>
 
