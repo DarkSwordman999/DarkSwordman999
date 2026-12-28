@@ -162,11 +162,12 @@ Labs 1–5 were removed from the public list because of their limited practical 
 <details>
 <summary><strong><img src="profile/ui/desktop.svg" width="17" height="17" alt="" /> Native desktop software</strong></summary>
 
-Both applications use **C++17 and Windows API (Win32)** directly.
+Two native applications use **C++17 and Windows API (Win32)** directly; QuotaDeck is a separate Python/Qt developer tool.
 
 | Project | Description | Stack |
 |---|---|---|
 | [Restaurant Order System](https://github.com/DarkSwordman999/restaurant-order-system) | Waiter and kitchen interface from table to service. PostgreSQL restores orders after restart, preserves original prices and records revenue once. Verified with two concurrent sessions. | Windows API, C++17, PostgreSQL, libpq |
 | [DocStorage](https://github.com/DarkSwordman999/construction-doc-storage) | Native FHWA drawing catalog, SQLite and typo-tolerant trigram search. On a functional test collection of 10,000 synthetic cards, search took 51 ms and median edit save time decreased from 889 to 73 ms across seven runs. | Unicode Windows API, C++17, SQLite |
+| [QuotaDeck](https://github.com/DarkSwordman999/quotadeck) | Resizable local monitor for Codex, Claude Code and Free Claude Code. Read-only adapters, accurate distinction between quota, context and spend; Windows Credential Manager, 14 tests and Windows release pipeline. | Python, PySide6, JSON-RPC, HTTP API, Windows Credential Manager |
 
 </details>

@@ -199,11 +199,12 @@
 <details>
 <summary><strong><img src="profile/ui/desktop.svg" width="17" height="17" alt="" /> Десктопные приложения</strong></summary>
 
-Оба приложения написаны на **C++17**. Окна, элементы управления и обработка событий реализованы напрямую через **Windows API (Win32)**.
+Два нативных приложения написаны на **C++17 / Windows API (Win32)**; QuotaDeck — отдельный инструмент разработчика на Python и Qt.
 
 | Проект | Описание | Стек |
 |---|---|---|
 | [Restaurant Order System](https://github.com/DarkSwordman999/restaurant-order-system) | **Чистый Win32 и C++17.** Нативный интерфейс зала и кухни ведёт заказ от стола до подачи. PostgreSQL восстанавливает заказ после перезапуска, сохраняет исходную цену и учитывает выручку один раз. Проверено на двух одновременных сессиях. | Windows API, C++17, PostgreSQL, libpq |
 | [DocStorage](https://github.com/DarkSwordman999/construction-doc-storage) | **Чистый Win32 с Unicode и C++17.** Нативный реестр чертежей FHWA хранит карточки в SQLite. Триграммный поиск находит документы по фрагменту и с опечаткой. На 10 000 синтетических карточек поиск занял 51 мс, а сохранение правки ускорилось с 889 до 73 мс по медиане семи прогонов. | Windows API (Unicode), C++17, SQLite |
+| [QuotaDeck](https://github.com/DarkSwordman999/quotadeck) | Локальный адаптивный виджет для лимитов Codex, Claude Code и Free Claude Code. Read-only адаптеры, честное разделение квот, контекста и расходов, ключи в Windows Credential Manager. 14 тестов, Windows-инсталлятор и сборка релиза. | Python, PySide6, JSON-RPC, HTTP API, Windows Credential Manager |
 
 </details>
