@@ -31,7 +31,7 @@
 
 #### Граф связей навыков
 
-![Граф навыков и проектов](profile/network-ru.svg)
+![Граф навыков и проектов](https://darkswordman999.github.io/DarkSwordman999/profile/network-ru.svg)
 
 </details>
 

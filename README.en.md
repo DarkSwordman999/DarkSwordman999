@@ -31,7 +31,7 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 #### Skill connections
 
-![Project and skill graph](profile/network-en.svg)
+![Project and skill graph](https://darkswordman999.github.io/DarkSwordman999/profile/network-en.svg)
 
 </details>
 
