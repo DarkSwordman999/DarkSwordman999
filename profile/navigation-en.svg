@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" role="img" aria-labelledby="title desc">
+<title id="title">Find the project you need</title>
+<desc id="desc">Data Science, Backend, Desktop. Expand a section. Choose a project. README · code · demo</desc>
+<rect x="1" y="1" width="898" height="224" rx="14" fill="#090a0b" stroke="#28282a"/>
+<path d="M22 22h54" stroke="#ff303d" stroke-width="2.5" stroke-linecap="round"/>
+<text x="22" y="49" fill="#f3f4f6" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="650">Find the project you need</text>
+<rect x="22" y="66" width="276" height="72" rx="8" fill="#111214" stroke="#292a2d"/>
+<rect x="33" y="80" width="3" height="43" rx="1.5" fill="#ff303d"/>
+<text x="46" y="94" fill="#ff414e" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing=".6">DATA SCIENCE</text>
+<text x="46" y="119" fill="#c6c8cc" font-family="Segoe UI,Arial,sans-serif" font-size="18">Thesis · ML · LLM</text>
+<rect x="312" y="66" width="276" height="72" rx="8" fill="#111214" stroke="#292a2d"/>
+<rect x="323" y="80" width="3" height="43" rx="1.5" fill="#ff303d"/>
+<text x="336" y="94" fill="#ff414e" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing=".6">BACKEND</text>
+<text x="336" y="119" fill="#c6c8cc" font-family="Segoe UI,Arial,sans-serif" font-size="18">API · databases</text>
+<rect x="602" y="66" width="276" height="72" rx="8" fill="#111214" stroke="#292a2d"/>
+<rect x="613" y="80" width="3" height="43" rx="1.5" fill="#ff303d"/>
+<text x="626" y="94" fill="#ff414e" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing=".6">DESKTOP</text>
+<text x="626" y="119" fill="#c6c8cc" font-family="Segoe UI,Arial,sans-serif" font-size="18">C++ · WinAPI · Qt</text>
+<line x1="22" y1="155" x2="878" y2="155" stroke="#292a2d"/>
+<circle cx="37" cy="183" r="15" fill="#281014" stroke="#992631"/>
+<text x="37" y="188" text-anchor="middle" fill="#ff5963" font-family="Consolas,monospace" font-size="15" font-weight="700">01</text>
+<text x="60" y="189" fill="#ededee" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">Expand a section</text>
+<path d="M275 183h16m-6 -6 6 6-6 6" stroke="#ff414e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="327" cy="183" r="15" fill="#281014" stroke="#992631"/>
+<text x="327" y="188" text-anchor="middle" fill="#ff5963" font-family="Consolas,monospace" font-size="15" font-weight="700">02</text>
+<text x="350" y="189" fill="#ededee" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">Choose a project</text>
+<path d="M565 183h16m-6 -6 6 6-6 6" stroke="#ff414e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="617" cy="183" r="15" fill="#281014" stroke="#992631"/>
+<text x="617" y="188" text-anchor="middle" fill="#ff5963" font-family="Consolas,monospace" font-size="15" font-weight="700">03</text>
+<text x="640" y="189" fill="#ededee" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600">README · code · demo</text>
+</svg>

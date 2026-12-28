@@ -23,9 +23,9 @@ I care about turning ideas into working software with clear architecture, verifi
 
 #### <img src="profile/ui/search.svg" width="17" height="17" alt="" /> How to explore this profile
 
-- <img src="profile/ui/tools.svg" width="17" height="17" alt="" /> **Areas.** Expand a section using its arrow: **Data Science** (ML, thesis projects, LLMs), **Backend and databases** (web projects, databases and coursework), or **Native desktop software**.
-- <img src="profile/ui/file.svg" width="17" height="17" alt="" /> **Projects.** Click a project name in a table to find its README, code, metrics and demonstration. Hosted demos are linked separately where available.
-- <img src="profile/ui/chart.svg" width="17" height="17" alt="" /> **Quick overview.** Explore the tech stack, skill graph and GitHub statistics below, or use the [interactive portfolio](https://darkswordman999.github.io/) to search and filter projects by technology.
+<img width="100%" src="profile/navigation-en.svg" alt="Navigation map: expand Data Science, Backend or Desktop, choose a project and open its README, code and demo." />
+
+Expand a section with its arrow, then click a project name for its README, code, metrics and demonstration. The tech stack and statistics are below. For quick search and filters, use the [interactive portfolio](https://darkswordman999.github.io/).
 
 <details>
 <summary><strong><img src="profile/ui/tools.svg" width="17" height="17" alt="" /> Tech stack and engineering map</strong></summary>
