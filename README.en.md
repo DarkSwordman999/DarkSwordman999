@@ -106,7 +106,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 
 | Project | Description | Stack |
 |---|---|---|
-| [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | Regional panel data, fixed effects, clustering and dashboard. In the [study](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/blob/main/results/REPORT.md), a 1% increase in real income is associated with an estimated 1.18% decrease in poverty. | Python, pandas, statsmodels, scikit-learn, Streamlit, Docker |
+| [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | In a [panel study](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/blob/main/results/REPORT.md) of 82 Russian regions, a 1% increase in real income was associated with a **1.18%** decrease in poverty. The [2023 cross-section](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/tree/main/results/multivariate) adds factor and discriminant analysis, canonical correlations, MANOVA and an interactive similarity map using multidimensional scaling (MDS). | Python, pandas, statsmodels, scikit-learn, Streamlit, Docker |
 | [MathBridge](https://github.com/DarkSwordman999/md2docx-math) | Open-source contribution: upstream fix for text loss after a display equation ([PR #1](https://github.com/advancehs/md2docx-math/pull/1)); independent Markdown and screenshot OCR to editable Word. 97.78% classifier recall on 2,300 CROHME test formulas, local ONNX OCR, verified Word 16. [Metrics](https://github.com/DarkSwordman999/md2docx-math/blob/main/docs/ML.md). | Python, PySide6, ONNX, scikit-learn, OOXML |
 
 ### Language models
