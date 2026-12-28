@@ -61,8 +61,6 @@
 
 <img width="100%" src="profile/divider.svg" alt="" />
 
-## 🏅 Достижения и сертификаты
-
 <details>
 <summary><strong>📜 Сертификаты</strong></summary>
 
@@ -92,8 +90,6 @@
 </details>
 
 <img width="100%" src="profile/divider.svg" alt="" />
-
-## 🚀 Проекты и разработки
 
 <details>
 <summary><strong>📊 Data Science</strong></summary>

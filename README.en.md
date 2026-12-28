@@ -61,8 +61,6 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 <img width="100%" src="profile/divider.svg" alt="" />
 
-## 🏅 Achievements and certificates
-
 <details>
 <summary><strong>📜 Certifications</strong></summary>
 
@@ -86,8 +84,6 @@ Database engineering projects: [SALES](https://github.com/DarkSwordman999/SALES)
 </details>
 
 <img width="100%" src="profile/divider.svg" alt="" />
-
-## 🚀 Projects and engineering work
 
 <details>
 <summary><strong>📊 Data Science</strong></summary>
