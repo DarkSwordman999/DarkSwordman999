@@ -101,8 +101,8 @@ Software engineering coursework: requirements and feasibility, specification (GO
 
 | Project | Description | Stack |
 |---|---|---|
-| [CreditDSS](https://github.com/DarkSwordman999/credit-scoring-dss) | Credit application workflow from credit-history assessment to committee decision. An expert scorecard uses 14 characteristics and explains factors; several model families have been compared. [Live demo](https://creditdss-demo.onrender.com). | Python, FastAPI, PostgreSQL, React, TypeScript, Docker |
-| [FloraPlan](https://github.com/DarkSwordman999/flower-demand-planning) | Store-level forecasting and purchase planning with stock, shelf-life and package-size constraints. In an 84-day test simulation of one product at one location, shortages decreased from 41 to 36 units. [Live demo](https://floraplan-demo.onrender.com). | Python, FastAPI, statsmodels, PostgreSQL, React, TypeScript, Docker |
+| [CreditDSS](https://github.com/DarkSwordman999/credit-scoring-dss) | Credit application workflow from credit-history assessment to committee decision. An expert scorecard uses 14 characteristics and explains factors; several model families have been compared. [Live demo](https://creditdss-demo.onrender.com). [Concurrent batch scoring: 3,912 local evaluations, zero errors](https://github.com/DarkSwordman999/credit-scoring-dss/blob/main/docs/PARALLEL_SCORING.md). | Python, FastAPI, PostgreSQL, React, TypeScript, Docker |
+| [FloraPlan](https://github.com/DarkSwordman999/flower-demand-planning) | Store-level forecasting and purchase planning with stock, shelf-life and package-size constraints. In an 84-day test simulation of one product at one location, shortages decreased from 41 to 36 units. [Live demo](https://floraplan-demo.onrender.com). [Warm process pool: 3.93× on 100 real wholesale series](https://github.com/DarkSwordman999/flower-demand-planning/blob/main/docs/PARALLEL_FORECAST.md). | Python, FastAPI, statsmodels, PostgreSQL, React, TypeScript, Docker |
 
 ### Data analysis and applied ML
 
