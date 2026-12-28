@@ -109,9 +109,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 |---|---|---|
 | [visual-prolog-llm](https://github.com/DarkSwordman999/visual-prolog-llm) | Fine-tuning a language model to generate Visual Prolog. Dataset from six sources, content-based language filtering, LoRA adapter for Qwen2.5-Coder-1.5B and numerical benchmark. Compiler-based evaluation is an ongoing research direction. | Python, PyTorch, Unsloth, LoRA / QLoRA, Google Colab |
 
-</details>
-
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong><img src="profile/ui/enterprise.svg" width="17" height="17" alt="" /> Enterprise ML and application architecture</strong></summary>
@@ -119,6 +117,8 @@ Software engineering coursework: requirements and feasibility, specification (GO
 | Project | Description | Stack |
 |---|---|---|
 | [1c-enterprise-ml](https://github.com/DarkSwordman999/1c-enterprise-ml) | Customer churn prediction in 1C:Trade Management. Logistic regression implemented in BSL without an external ML service. On Online Retail II, selection of 10% of customers identified 634 churn cases versus 605 using recency ranking. [Load test](https://github.com/DarkSwordman999/1c-enterprise-ml/blob/main/docs/release-v1.1.md): 500,000 predictions in 186.65 seconds in a file-based database. | 1C:Enterprise 8.5, BSL, DCS, RLS, GitHub Actions |
+
+</details>
 
 </details>
 

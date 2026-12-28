@@ -128,9 +128,7 @@
 
 </details>
 
-</details>
-
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong><img src="profile/ui/enterprise.svg" width="17" height="17" alt="" /> Enterprise ML & Application Architecture</strong></summary>
@@ -138,6 +136,8 @@
 | Проект | Описание | Стек |
 |---|---|---|
 | [1c-enterprise-ml](https://github.com/DarkSwordman999/1c-enterprise-ml) | Прогноз оттока покупателей в 1С:УТ. Расширение обучает логистическую регрессию на BSL и рассчитывает риск по истории продаж без внешнего ML-сервиса. На данных Online Retail II при отборе 10% покупателей модель выявила 634 случая оттока против 605 у сортировки по давности покупки. [Нагрузочный тест](https://github.com/DarkSwordman999/1c-enterprise-ml/blob/main/docs/release-v1.1.md) — 500 000 прогнозов за 186,65 с в файловой базе. | 1С:Предприятие 8.5, УТ 11.5, BSL, СКД, RLS, GitHub Actions |
+
+</details>
 
 </details>
 
