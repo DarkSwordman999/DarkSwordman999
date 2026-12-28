@@ -109,11 +109,12 @@
 <img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
-<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> Анализ данных</strong></summary>
+<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> Анализ данных и прикладной ML</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
 | [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | Как ВРП, инвестиции и доходы связаны с бедностью, продолжительностью жизни и обеспеченностью жильём? Панельные модели с фиксированными эффектами региона и года, кластеризация и интерактивная панель. По [оценкам исследования](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/blob/main/results/REPORT.md), рост реальных доходов на 1 % связан со снижением уровня бедности примерно на **1,18 %**. | Python, pandas, statsmodels, scikit-learn, Streamlit, Docker |
+| [Snake RL Lab](https://github.com/DarkSwordman999/the_snake) | Самостоятельное развитие учебной игры в RL-исследование: Double DQN и Q-learning, 3 seed, независимая оценка и перенос на большое поле. DQN: 41,26 яблока в среднем против 24,79 у greedy; BFS — сильнее по счёту. [Метрики и демо](https://github.com/DarkSwordman999/the_snake/blob/main/docs/rl/EXPERIMENT.md). | Python, NumPy, Pygame, RL, GitHub Actions |
 
 </details>
 
@@ -153,7 +154,6 @@
 |---|---|---|
 | [kittygram-final-ad](https://github.com/DarkSwordman999/kittygram-final-ad) | fullstack-приложение в Docker, CI/CD через GitHub Actions | Django, React, Docker, GitHub Actions |
 | [api-final-yatube-ad](https://github.com/DarkSwordman999/api-final-yatube-ad) | API соцсети: посты, комментарии, группы, подписки, JWT | Django REST Framework, SimpleJWT |
-| [the_snake](https://github.com/DarkSwordman999/the_snake) | игра «Змейка» | Pygame, pytest |
 
 </details>
 
