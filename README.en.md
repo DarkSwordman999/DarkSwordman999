@@ -35,7 +35,7 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 </details>
 
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong>📊 GitHub statistics</strong></summary>

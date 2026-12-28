@@ -35,7 +35,7 @@
 
 </details>
 
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong>📊 Статистика GitHub</strong></summary>
@@ -110,7 +110,7 @@
 
 </details>
 
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong>📊 Анализ данных</strong></summary>
@@ -121,7 +121,7 @@
 
 </details>
 
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong>🤖 Языковые модели</strong></summary>
@@ -174,7 +174,7 @@
 
 </details>
 
-<img width="100%" src="profile/divider.svg" alt="" />
+<img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
 <summary><strong>🏦 Курс Python от практика из Сбера — 8 лабораторных</strong></summary>
