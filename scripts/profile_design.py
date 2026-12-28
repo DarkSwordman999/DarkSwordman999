@@ -34,15 +34,15 @@ def svg(w, h, body, title):
 
 
 def banner():
-    body = [box(.5,.5,907,159,16,BG,BORDER),
+    body = [box(.5,.5,907,159,16,"#030303","#383838"),
             '<defs><linearGradient id="redline"><stop stop-color="#ff2929"/><stop offset="1" stop-color="#ff2929" stop-opacity="0"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1b1b1b" stroke-width="1"/></pattern></defs>',
             '<rect x="1" y="1" width="906" height="158" rx="15" fill="url(#grid)" opacity=".55"/>',
-            '<path d="M 28 30 H 124 M 28 30 V 65 M 880 130 H 784 M 880 130 V 95" stroke="#a51e1e" fill="none" stroke-width="2"/>',
+            '<path d="M 28 30 H 124 M 28 30 V 65 M 880 130 H 784 M 880 130 V 95" stroke="#ff2929" fill="none" stroke-width="2.4"/>',
             '<path d="M28 148 H880" stroke="url(#redline)" stroke-width="2"/>',
             '<g transform="translate(95 61)" fill="none" stroke="#ff2929" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 22 L24 0 42 17 18 42Z"/><path d="M8 26L26 8M25 35L34 26"/><circle cx="21" cy="21" r="31" opacity=".22"/></g>',
-            txt(454,48,"SOFTWARE ENGINEERING  /  PORTFOLIO",11,MUTED,600,"middle",True),
-            txt(454,94,"DarkSwordman999",43,TEXT,750,"middle"),
-            txt(454,122,"BACKEND  ·  DATABASES  ·  APPLIED ML",14,ACCENT,600,"middle",True),
+            txt(454,45,"SOFTWARE ENGINEERING  /  PORTFOLIO",13,"#d1d1d1",700,"middle",True),
+            txt(454,93,"DarkSwordman999",47,"#ffffff",800,"middle"),
+            txt(454,123,"BACKEND  ·  DATABASES  ·  APPLIED ML",15,"#ff2929",750,"middle",True),
             '<circle cx="856" cy="32" r="4" fill="#ff2929"/>']
     return svg(908,160,"".join(body),"DarkSwordman999 — software engineering portfolio")
 

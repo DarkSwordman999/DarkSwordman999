@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="profile/banner.svg" alt="DarkSwordman999 | Backend · Databases · Applied ML" />
+<img width="100%" src="profile/banner-centered.svg" alt="DarkSwordman999 | Backend · Databases · Applied ML" />
 
 ![Build systems that make data useful. Design databases that hold up under load. Turn models into practical decisions.](profile/typing.svg)
 
@@ -13,7 +13,7 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>⚡ Коротко обо мне</strong></summary>
+<summary><strong><img src="profile/ui/bolt.svg" width="17" height="17" alt="" /> Коротко обо мне</strong></summary>
 
 Я Владислав, студент ТулГУ (ИПМКН), развиваюсь на стыке **Backend, Data Engineering и прикладного ML**. Мне интересен полный цикл инженерной разработки: от предметной области и архитектуры данных до работающего продукта, измерений и развёртывания.
 
@@ -23,7 +23,7 @@
 - **Разработка ПО.** Python backend на FastAPI/Django, React + TypeScript, нативные приложения на C++17/WinAPI. Стараюсь доводить проекты до удобного интерфейса, понятной документации, воспроизводимых проверок и CI/CD.
 
 <details>
-<summary><strong>🛠 Технологический стек и направления</strong></summary>
+<summary><strong><img src="profile/ui/tools.svg" width="17" height="17" alt="" /> Технологический стек и направления</strong></summary>
 
 ![Основной технологический стек](profile/stack-ru.svg)
 
@@ -38,7 +38,7 @@
 <img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
-<summary><strong>📊 Статистика GitHub</strong></summary>
+<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> Статистика GitHub</strong></summary>
 
 ![Статистика GitHub: вклады, текущая и рекордная серии, репозитории и звёзды](https://darkswordman999.github.io/DarkSwordman999/profile/stats-ru.svg)
 
@@ -62,7 +62,7 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>📜 Сертификаты</strong></summary>
+<summary><strong><img src="profile/ui/certificate.svg" width="17" height="17" alt="" /> Сертификаты</strong></summary>
 
 <table>
 <tr>
@@ -75,11 +75,11 @@
 
 Сертификат **Национальной системы оценки ИТ-компетенций** (Минцифры России): подтверждена ИТ-компетенция «PostgreSQL», раздел «Теория».
 
-- 📅 действителен до **22.06.2027**
-- 📄 [оригинал PDF](certificates/it-competence-postgresql.pdf) — файл с Госуслуг без изменений
-- 🔏 [электронная подпись](certificates/it-competence-postgresql.pdf.sig) — документ подписан **Минцифры России** 23.06.2026, подпись лежит отдельным файлом `.sig` (ГОСТ Р 34.10-2012)
-- ✅ проверить самому: загрузить PDF и `.sig` в [сервис проверки электронной подписи на Госуслугах](https://e-trust.gosuslugi.ru/check/sign)
-- 🔎 [контрольные суммы, сведения о подписи и все сертификаты](certificates/)
+- <img src="profile/ui/calendar.svg" width="17" height="17" alt="" /> действителен до **22.06.2027**
+- <img src="profile/ui/file.svg" width="17" height="17" alt="" /> [оригинал PDF](certificates/it-competence-postgresql.pdf) — файл с Госуслуг без изменений
+- <img src="profile/ui/lock.svg" width="17" height="17" alt="" /> [электронная подпись](certificates/it-competence-postgresql.pdf.sig) — документ подписан **Минцифры России** 23.06.2026, подпись лежит отдельным файлом `.sig` (ГОСТ Р 34.10-2012)
+- <img src="profile/ui/check.svg" width="17" height="17" alt="" /> проверить самому: загрузить PDF и `.sig` в [сервис проверки электронной подписи на Госуслугах](https://e-trust.gosuslugi.ru/check/sign)
+- <img src="profile/ui/search.svg" width="17" height="17" alt="" /> [контрольные суммы, сведения о подписи и все сертификаты](certificates/)
 
 Практика по PostgreSQL — в разделе [«Базы данных»](#базы-данных): [SALES](https://github.com/DarkSwordman999/SALES), [TAXI-db](https://github.com/DarkSwordman999/TAXI-db), [VUZ-db](https://github.com/DarkSwordman999/VUZ-db).
 
@@ -92,10 +92,10 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>📊 Data Science</strong></summary>
+<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> Data Science</strong></summary>
 
 <details>
-<summary><strong>🎓 Основа ВКР: системы поддержки принятия решений на машинном обучении</strong></summary>
+<summary><strong><img src="profile/ui/study.svg" width="17" height="17" alt="" /> Основа ВКР: системы поддержки принятия решений на машинном обучении</strong></summary>
 
 Практические работы по курсу «Программная инженерия» (ТулГУ, ИПМКН): обследование и анализ осуществимости, требования и ТЗ по ГОСТ 34.602-89, функциональная (IDEF0, IDEF3) и объектная (UML) модели, план проекта, первый прототип ML-модели на синтетических данных.
 
@@ -109,7 +109,7 @@
 <img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
-<summary><strong>📊 Анализ данных</strong></summary>
+<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> Анализ данных</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
@@ -120,7 +120,7 @@
 <img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
-<summary><strong>🤖 Языковые модели</strong></summary>
+<summary><strong><img src="profile/ui/ai.svg" width="17" height="17" alt="" /> Языковые модели</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
@@ -133,7 +133,7 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>🏢 Enterprise ML & Application Architecture</strong></summary>
+<summary><strong><img src="profile/ui/enterprise.svg" width="17" height="17" alt="" /> Enterprise ML & Application Architecture</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
@@ -144,10 +144,10 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>⚙️ Backend</strong></summary>
+<summary><strong><img src="profile/ui/backend.svg" width="17" height="17" alt="" /> Backend</strong></summary>
 
 <details>
-<summary><strong>🚀 Проекты Яндекс Практикума</strong></summary>
+<summary><strong><img src="profile/ui/rocket.svg" width="17" height="17" alt="" /> Проекты Яндекс Практикума</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
@@ -160,7 +160,7 @@
 <a name="базы-данных"></a>
 
 <details>
-<summary><strong>🗄️ Базы данных</strong></summary>
+<summary><strong><img src="profile/ui/database.svg" width="17" height="17" alt="" /> Базы данных</strong></summary>
 
 | Проект | Описание | Стек |
 |---|---|---|
@@ -173,7 +173,7 @@
 <img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
-<summary><strong>🏦 Курс Python от практика из Сбера — 8 лабораторных</strong></summary>
+<summary><strong><img src="profile/ui/bank.svg" width="17" height="17" alt="" /> Курс Python от практика из Сбера — 8 лабораторных</strong></summary>
 
 > **Преподаватель — Алексей Васильевич Цымлов** ([@Tsymlov](https://github.com/Tsymlov))
 > - руководил направлением в **Сбербанке** — департамент экспериментальных систем машинного обучения;
@@ -197,7 +197,7 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>💻 Десктопные приложения</strong></summary>
+<summary><strong><img src="profile/ui/desktop.svg" width="17" height="17" alt="" /> Десктопные приложения</strong></summary>
 
 Оба приложения написаны на **C++17**. Окна, элементы управления и обработка событий реализованы напрямую через **Windows API (Win32)**.
 

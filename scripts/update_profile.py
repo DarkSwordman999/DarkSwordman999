@@ -127,7 +127,7 @@ def public_metrics():
 
 def render(data):
     OUT.mkdir(exist_ok=True)
-    (OUT/"banner.svg").write_text(design.banner(),encoding="utf-8")
+    (OUT/"banner-centered.svg").write_text(design.banner(),encoding="utf-8")
     (OUT/"typing.svg").write_text(design.typing(),encoding="utf-8")
     for ru,locale in ((True,"ru"),(False,"en")):
         (OUT/f"stats-{locale}.svg").write_text(design.stats(data,ru),encoding="utf-8")

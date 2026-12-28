@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="profile/banner.svg" alt="DarkSwordman999 | Backend · Databases · Applied ML" />
+<img width="100%" src="profile/banner-centered.svg" alt="DarkSwordman999 | Backend · Databases · Applied ML" />
 
 ![Build systems that make data useful. Design databases that hold up under load. Turn models into practical decisions.](profile/typing.svg)
 
@@ -13,7 +13,7 @@
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>⚡ At a glance</strong></summary>
+<summary><strong><img src="profile/ui/bolt.svg" width="17" height="17" alt="" /> At a glance</strong></summary>
 
 I'm Vladislav, a student at Tula State University (IAMCS), developing my expertise across **backend engineering, data engineering and applied ML**. I enjoy the entire engineering cycle: understanding the domain, designing the data architecture, building and measuring a working product, and preparing it for deployment.
 
@@ -23,7 +23,7 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 - **Software development.** Python backend with FastAPI/Django, React and TypeScript interfaces, native C++17/WinAPI applications. I emphasize usable interfaces, clear documentation, reproducible verification and CI/CD.
 
 <details>
-<summary><strong>🛠 Tech stack and engineering map</strong></summary>
+<summary><strong><img src="profile/ui/tools.svg" width="17" height="17" alt="" /> Tech stack and engineering map</strong></summary>
 
 ![Core technologies](profile/stack-en.svg)
 
@@ -38,7 +38,7 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 <img width="100%" src="profile/divider-sub.svg" alt="" />
 
 <details>
-<summary><strong>📊 GitHub statistics</strong></summary>
+<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> GitHub statistics</strong></summary>
 
 ![GitHub statistics: contributions, current and longest streak, repositories and stars](https://darkswordman999.github.io/DarkSwordman999/profile/stats-en.svg)
 
@@ -62,7 +62,7 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>📜 Certifications</strong></summary>
+<summary><strong><img src="profile/ui/certificate.svg" width="17" height="17" alt="" /> Certifications</strong></summary>
 
 <table><tr><td width="240" align="center">
 <a href="certificates/it-competence-postgresql.pdf"><img src="certificates/it-competence-postgresql.png" width="220" alt="Advanced PostgreSQL IT competency certificate"></a>
@@ -86,7 +86,7 @@ Database engineering projects: [SALES](https://github.com/DarkSwordman999/SALES)
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>📊 Data Science</strong></summary>
+<summary><strong><img src="profile/ui/chart.svg" width="17" height="17" alt="" /> Data Science</strong></summary>
 
 ### ML-based decision support · thesis projects
 
@@ -114,7 +114,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>🏢 Enterprise ML and application architecture</strong></summary>
+<summary><strong><img src="profile/ui/enterprise.svg" width="17" height="17" alt="" /> Enterprise ML and application architecture</strong></summary>
 
 | Project | Description | Stack |
 |---|---|---|
@@ -125,7 +125,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>⚙️ Backend and databases</strong></summary>
+<summary><strong><img src="profile/ui/backend.svg" width="17" height="17" alt="" /> Backend and databases</strong></summary>
 
 ### Yandex Practicum projects
 
@@ -160,7 +160,7 @@ Labs 1–5 were removed from the public list because of their limited practical 
 <img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
-<summary><strong>💻 Native desktop software</strong></summary>
+<summary><strong><img src="profile/ui/desktop.svg" width="17" height="17" alt="" /> Native desktop software</strong></summary>
 
 Both applications use **C++17 and Windows API (Win32)** directly.
 
