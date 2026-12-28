@@ -29,6 +29,10 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 ![Engineering map](profile/skills-en.svg)
 
+#### Skill connections
+
+![Project and skill graph](profile/network-en.svg)
+
 </details>
 
 <details>
@@ -53,6 +57,10 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 </details>
 
+---
+
+## 🏅 Achievements and certificates
+
 <details>
 <summary><strong>📜 Certifications</strong></summary>
 
@@ -74,6 +82,10 @@ Database engineering projects: [SALES](https://github.com/DarkSwordman999/SALES)
 
 </td></tr></table>
 </details>
+
+---
+
+## 🚀 Projects and engineering work
 
 <details open>
 <summary><strong>📊 Data Science</strong></summary>
@@ -101,6 +113,8 @@ Software engineering coursework: requirements and feasibility, specification (GO
 
 </details>
 
+---
+
 <details>
 <summary><strong>🏢 Enterprise ML and application architecture</strong></summary>
 
@@ -109,6 +123,8 @@ Software engineering coursework: requirements and feasibility, specification (GO
 | [1c-enterprise-ml](https://github.com/DarkSwordman999/1c-enterprise-ml) | Customer churn prediction in 1C:Trade Management. Logistic regression implemented in BSL without an external ML service. On Online Retail II, selection of 10% of customers identified 634 churn cases versus 605 using recency ranking. [Load test](https://github.com/DarkSwordman999/1c-enterprise-ml/blob/main/docs/release-v1.1.md): 500,000 predictions in 186.65 seconds in a file-based database. | 1C:Enterprise 8.5, BSL, DCS, RLS, GitHub Actions |
 
 </details>
+
+---
 
 <details>
 <summary><strong>⚙️ Backend and databases</strong></summary>
@@ -142,6 +158,8 @@ Instructor Alexey Tsymlov ([@Tsymlov](https://github.com/Tsymlov)), former leade
 Labs 1–5 were removed from the public list because of their limited practical value.
 
 </details>
+
+---
 
 <details>
 <summary><strong>💻 Native desktop software</strong></summary>

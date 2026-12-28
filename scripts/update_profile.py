@@ -113,12 +113,16 @@ def public_metrics():
         raise ValueError("Public repo count changed during refresh; retry later")
     stars = sum(r["stargazers_count"] for r in repos)
     langs = collections.Counter()
+    projects = []
     for r in repos:
         if not r["fork"]:
             metrics = fetch(r["languages_url"], as_json=True)
             langs.update(metrics)
+            projects.append({"name":r["name"],"topics":r.get("topics",[]),
+                             "languages":list(metrics),"pushed_at":r["pushed_at"],
+                             "archived":r["archived"]})
     return {"followers":user["followers"], "public_repos":len(repos), "stars":stars,
-            "language_bytes":dict(langs.most_common())}
+            "language_bytes":dict(langs.most_common()),"projects":projects}
 
 
 def render(data):
@@ -132,6 +136,7 @@ def render(data):
         (OUT/f"snake-{locale}.svg").write_text(design.snake(data,ru),encoding="utf-8")
         (OUT/f"skills-{locale}.svg").write_text(design.graph(ru),encoding="utf-8")
         (OUT/f"stack-{locale}.svg").write_text(design.tech_stack(ru,OUT/"icons"),encoding="utf-8")
+        (OUT/f"network-{locale}.svg").write_text(design.network(data,ru),encoding="utf-8")
     (OUT/"snapshot.json").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 
 

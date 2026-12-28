@@ -204,3 +204,89 @@ def tech_stack(ru, icon_dir):
                 body.append(f'<path d="{esc(d)}" transform="translate({x+13} {y+15}) scale(1)" fill="{ACCENT}"/>')
         body.append(txt(x+48,y+33,label,13,TEXT,600))
     return svg(908,257,"".join(body),"Core technologies")
+
+
+def network(data, ru):
+    import collections
+    topic_names={"postgresql":"PostgreSQL","sql-server":"SQL Server","fastapi":"FastAPI",
+                 "django":"Django","react":"React","docker":"Docker","typescript":"TypeScript",
+                 "winapi":"WinAPI","sql":"SQL","etl":"ETL","data-engineering":"ETL",
+                 "machine-learning":"ML","credit-risk":"ML","time-series":"ML",
+                 "demand-forecasting":"ML","1c-enterprise":"1C Enterprise","bsl":"1C Enterprise",
+                 "regression":"ML","pandas":"pandas","sqlalchemy":"SQLAlchemy","github-actions":"CI/CD",
+                 "pytest":"Testing","plpgsql":"SQL","tsql":"SQL"}
+    languages={"Python","C++","C#","TypeScript","JavaScript","Prolog","1C Enterprise","SQL"}
+    aliases={"credit-scoring-dss":"CreditDSS","flower-demand-planning":"FloraPlan",
+             "construction-doc-storage":"DocStorage","restaurant-order-system":"Restaurant POS",
+             "socioeconomic-factors-analysis":"Regional analytics","visual-prolog-llm":"Visual Prolog LLM",
+             "1c-enterprise-ml":"1C ML","kittygram-final-ad":"Kittygram","api-final-yatube-ad":"Yatube API"}
+    excluded={"darkswordman999","darkswordman999.github.io"}
+    projects=[p for p in data.get("projects",[]) if p["name"].lower() not in excluded
+              and not p.get("archived") and not __import__("re").match(r"lab[1-5]_",p["name"],__import__("re").I)]
+    projects=sorted(projects,key=lambda p:p["pushed_at"],reverse=True)[:16]
+    rel={}
+    for p in projects:
+        names={x for x in p["languages"] if x in languages}|{topic_names[t] for t in p["topics"] if t in topic_names}
+        # Major source languages and repository topics provide evidence for every edge.
+        if not names: names=set(p["languages"][:1])
+        rel[p["name"]]=names
+    counts=collections.Counter(x for values in rel.values() for x in values)
+    selected=set(x for x,_ in counts.most_common(15))
+    # Keep one evidenced edge for every project, including newly discovered projects.
+    for values in rel.values():
+        if values and not selected.intersection(values):
+            selected.add(sorted(values)[0])
+    skills=sorted(selected,key=lambda s:(-counts[s],s))
+    nodes=[]
+    for i,p in enumerate(projects):
+        angle=i*2*math.pi/max(len(projects),1)-math.pi/2
+        nodes.append({"id":p["name"],"label":aliases.get(p["name"],p["name"]),"skill":False,
+                      "x":454+353*math.cos(angle),"y":237+154*math.sin(angle)})
+    for i,s in enumerate(skills):
+        angle=i*2*math.pi/max(len(skills),1)-math.pi/2
+        nodes.append({"id":"skill:"+s,"label":s,"skill":True,
+                      "x":454+175*math.cos(angle),"y":237+84*math.sin(angle)})
+    by_id={n["id"]:n for n in nodes}
+    edges=[(p,"skill:"+s) for p,values in rel.items() for s in sorted(values&selected)]
+    # Spring relaxation with label-aware repulsion; outer projects and inner skills
+    # retain gentle anchors so labels stay readable and no random layout is committed.
+    initial={n["id"]:(n["x"],n["y"]) for n in nodes}
+    for _ in range(220):
+        velocity={n["id"]:[0.0,0.0] for n in nodes}
+        for i,a in enumerate(nodes):
+            for b in nodes[i+1:]:
+                dx=b["x"]-a["x"];dy=b["y"]-a["y"]
+                dist=max(1,math.hypot(dx,dy))
+                gap=max(25,(len(a["label"])+len(b["label"]))*2.3+18)
+                force=max(0,gap-dist)*.16+12/max(dist,1)
+                vx=dx/dist*force;vy=dy/dist*force
+                velocity[a["id"]][0]-=vx;velocity[a["id"]][1]-=vy
+                velocity[b["id"]][0]+=vx;velocity[b["id"]][1]+=vy
+        for aid,bid in edges:
+            a,b=by_id[aid],by_id[bid];dx=b["x"]-a["x"];dy=b["y"]-a["y"]
+            dist=max(1,math.hypot(dx,dy));force=(dist-150)*.007
+            for n,m in ((a,1),(b,-1)):
+                velocity[n["id"]][0]+=m*dx/dist*force;velocity[n["id"]][1]+=m*dy/dist*force
+        for n in nodes:
+            x,y=initial[n["id"]];vx,vy=velocity[n["id"]]
+            n["x"]=max(70,min(838,n["x"]+vx+(x-n["x"])*.055))
+            n["y"]=max(67,min(406,n["y"]+vy+(y-n["y"])*.07))
+    body=[box(.5,.5,907,445,14,BG),
+          '<defs><pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#252525"/></pattern></defs><rect x="1" y="46" width="906" height="397" fill="url(#dots)" opacity=".8"/>',
+          '<style>@keyframes pulse{0%,100%{opacity:.42}50%{opacity:.95}}.edge{animation:pulse 5s ease-in-out infinite}.dot{animation:pulse 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.edge,.dot{animation:none}}</style>',
+          txt(24,30,"Граф проектов и навыков" if ru else "Project & skill network",17,TEXT,700),
+          txt(884,30,f"{len(projects)} "+("проектов" if ru else "projects")+f" · {len(skills)} "+("навыков" if ru else "skills"),11,MUTED,500,"end",True)]
+    for i,(aid,bid) in enumerate(edges):
+        a,b=by_id[aid],by_id[bid]
+        body.append(f'<line class="edge" x1="{a["x"]:.2f}" y1="{a["y"]:.2f}" x2="{b["x"]:.2f}" y2="{b["y"]:.2f}" stroke="#682020" stroke-width="1.25" style="animation-delay:{(i%8)*-.36}s"/>')
+    for i,n in enumerate(nodes):
+        x,y=n["x"],n["y"];color=ACCENT if n["skill"] else "#949494";r=5+min(counts[n["label"]],4) if n["skill"] else 4
+        if n["skill"]:
+            body.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r+5}" fill="none" stroke="#632020" stroke-width="1.4" class="dot" style="animation-delay:{(i%6)*-.42}s"/>')
+        body.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="{color}"><title>{esc(n["label"])}</title></circle>')
+        # Dark halo behind the labels avoids illegibility at edge crossings.
+        body.append(f'<text x="{x:.2f}" y="{y+r+13:.2f}" font-family="system-ui,Arial,sans-serif" font-size="12" font-weight="{650 if n["skill"] else 500}" text-anchor="middle" fill="{TEXT if n["skill"] else MUTED}" stroke="#090909" stroke-width="3" paint-order="stroke">{esc(n["label"])}</text>')
+    body.extend([f'<circle cx="26" cy="427" r="4" fill="{ACCENT}"/>',txt(37,431,"Навыки" if ru else "Skills",11,MUTED),
+                 '<circle cx="113" cy="427" r="4" fill="#949494"/>',txt(124,431,"Проекты" if ru else "Projects",11,MUTED),
+                 txt(884,431,"Связи: языки и темы GitHub" if ru else "Edges: GitHub languages and topics",10,MUTED,500,"end")])
+    return svg(908,446,"".join(body),"Project and skill network")

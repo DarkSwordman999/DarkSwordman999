@@ -1487,5 +1487,391 @@
     "Mako": 1723,
     "Jupyter Notebook": 11767,
     "Python": 5149637
-  }
+  },
+  "projects": [
+    {
+      "name": "DarkSwordman999",
+      "topics": [],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-12-28T07:06:09Z",
+      "archived": false
+    },
+    {
+      "name": "SALES",
+      "topics": [
+        "c",
+        "database",
+        "plpgsql",
+        "postgresql",
+        "sql",
+        "sql-server",
+        "tsql"
+      ],
+      "languages": [
+        "Python",
+        "PowerShell",
+        "Shell",
+        "Batchfile",
+        "PLpgSQL",
+        "TSQL",
+        "C#",
+        "C++",
+        "Perl",
+        "C",
+        "Dockerfile"
+      ],
+      "pushed_at": "2026-12-28T05:52:43Z",
+      "archived": false
+    },
+    {
+      "name": "construction-doc-storage",
+      "topics": [
+        "codeblocks",
+        "coursework",
+        "cpp",
+        "cpp17",
+        "gui",
+        "mingw",
+        "oop",
+        "trigram-search",
+        "university-labs",
+        "winapi"
+      ],
+      "languages": [
+        "C++",
+        "PowerShell"
+      ],
+      "pushed_at": "2026-12-27T19:55:59Z",
+      "archived": false
+    },
+    {
+      "name": "restaurant-order-system",
+      "topics": [
+        "codeblocks",
+        "coursework",
+        "cpp",
+        "cpp17",
+        "gui",
+        "mingw",
+        "oop",
+        "university-labs",
+        "winapi"
+      ],
+      "languages": [
+        "C++",
+        "PLpgSQL",
+        "PowerShell",
+        "Python"
+      ],
+      "pushed_at": "2026-12-27T18:35:58Z",
+      "archived": false
+    },
+    {
+      "name": "flower-demand-planning",
+      "topics": [
+        "demand-forecasting",
+        "demand-planning",
+        "docker",
+        "fastapi",
+        "fefo",
+        "inventory-management",
+        "postgresql",
+        "python",
+        "react",
+        "replenishment",
+        "retail",
+        "time-series",
+        "typescript"
+      ],
+      "languages": [
+        "Python",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Dockerfile",
+        "Shell",
+        "Mako",
+        "Batchfile"
+      ],
+      "pushed_at": "2026-12-28T06:59:50Z",
+      "archived": false
+    },
+    {
+      "name": "credit-scoring-dss",
+      "topics": [
+        "credit-risk",
+        "credit-scoring",
+        "decision-support",
+        "docker",
+        "fastapi",
+        "fintech",
+        "postgresql",
+        "python",
+        "react",
+        "risk-management",
+        "scorecard",
+        "typescript",
+        "underwriting"
+      ],
+      "languages": [
+        "Python",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Dockerfile",
+        "Shell",
+        "Mako",
+        "Batchfile"
+      ],
+      "pushed_at": "2026-12-28T06:59:45Z",
+      "archived": false
+    },
+    {
+      "name": "1c-enterprise-ml",
+      "topics": [
+        "1c",
+        "1c-enterprise",
+        "bsl",
+        "churn-prediction",
+        "customer-retention",
+        "logistic-regression",
+        "machine-learning"
+      ],
+      "languages": [
+        "1C Enterprise",
+        "PowerShell",
+        "Shell",
+        "Dockerfile"
+      ],
+      "pushed_at": "2026-12-27T16:39:01Z",
+      "archived": false
+    },
+    {
+      "name": "TAXI-db",
+      "topics": [
+        "postgresql",
+        "sql",
+        "etl",
+        "chicago-taxi",
+        "data-analytics",
+        "data-engineering",
+        "query-optimization"
+      ],
+      "languages": [
+        "Python",
+        "Shell",
+        "PLpgSQL",
+        "Batchfile"
+      ],
+      "pushed_at": "2026-12-28T07:00:00Z",
+      "archived": false
+    },
+    {
+      "name": "VUZ-db",
+      "topics": [
+        "database",
+        "postgresql",
+        "sql"
+      ],
+      "languages": [
+        "Python",
+        "Shell"
+      ],
+      "pushed_at": "2026-12-28T06:42:53Z",
+      "archived": false
+    },
+    {
+      "name": "visual-prolog-llm",
+      "topics": [],
+      "languages": [
+        "Prolog",
+        "Python",
+        "Jupyter Notebook",
+        "Jinja",
+        "Perl"
+      ],
+      "pushed_at": "2026-12-28T05:50:51Z",
+      "archived": false
+    },
+    {
+      "name": "socioeconomic-factors-analysis",
+      "topics": [
+        "data-analysis",
+        "pandas",
+        "python",
+        "regression",
+        "rosstat"
+      ],
+      "languages": [
+        "Python",
+        "Dockerfile"
+      ],
+      "pushed_at": "2026-12-28T04:11:13Z",
+      "archived": false
+    },
+    {
+      "name": "the_snake",
+      "topics": [
+        "pygame",
+        "pytest",
+        "python",
+        "yandex-practicum"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-10T03:35:08Z",
+      "archived": false
+    },
+    {
+      "name": "lab8_Ecosystem",
+      "topics": [
+        "argparse",
+        "mvc",
+        "poetry",
+        "python",
+        "university-labs"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-30T17:17:33Z",
+      "archived": false
+    },
+    {
+      "name": "lab7_Databases",
+      "topics": [
+        "alembic",
+        "python",
+        "sqlalchemy",
+        "sqlite",
+        "university-labs"
+      ],
+      "languages": [
+        "Python",
+        "Mako"
+      ],
+      "pushed_at": "2026-09-30T17:03:03Z",
+      "archived": false
+    },
+    {
+      "name": "lab6_Web",
+      "topics": [
+        "fastapi",
+        "python",
+        "university-labs",
+        "web"
+      ],
+      "languages": [
+        "Python",
+        "HTML",
+        "CSS"
+      ],
+      "pushed_at": "2026-09-30T16:35:25Z",
+      "archived": false
+    },
+    {
+      "name": "lab5_GUI",
+      "topics": [
+        "gui",
+        "python",
+        "university-labs"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-30T16:17:19Z",
+      "archived": false
+    },
+    {
+      "name": "lab4_Functional",
+      "topics": [
+        "functional-programming",
+        "python",
+        "university-labs"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-30T16:06:06Z",
+      "archived": false
+    },
+    {
+      "name": "lab3_OOP",
+      "topics": [
+        "oop",
+        "python",
+        "university-labs"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-30T16:05:51Z",
+      "archived": false
+    },
+    {
+      "name": "lab2_Python",
+      "topics": [
+        "python",
+        "university-labs"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-30T15:34:32Z",
+      "archived": false
+    },
+    {
+      "name": "lab1_Git",
+      "topics": [
+        "git",
+        "github",
+        "python",
+        "university-labs"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "pushed_at": "2026-09-15T20:50:14Z",
+      "archived": false
+    },
+    {
+      "name": "kittygram-final-ad",
+      "topics": [
+        "django",
+        "docker",
+        "github-actions",
+        "react",
+        "yandex-practicum"
+      ],
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "Python",
+        "HTML",
+        "Dockerfile"
+      ],
+      "pushed_at": "2026-12-27T19:50:50Z",
+      "archived": false
+    },
+    {
+      "name": "api-final-yatube-ad",
+      "topics": [
+        "api",
+        "django",
+        "django-rest-framework",
+        "jwt",
+        "yandex-practicum"
+      ],
+      "languages": [
+        "Python",
+        "Shell",
+        "HTML"
+      ],
+      "pushed_at": "2026-09-12T09:58:43Z",
+      "archived": false
+    }
+  ]
 }

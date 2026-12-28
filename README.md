@@ -29,6 +29,10 @@
 
 ![Карта инженерных направлений](profile/skills-ru.svg)
 
+#### Граф связей навыков
+
+![Граф навыков и проектов](profile/network-ru.svg)
+
 </details>
 
 <details>
@@ -52,6 +56,10 @@
 </details>
 
 </details>
+
+---
+
+## 🏅 Достижения и сертификаты
 
 <details>
 <summary><strong>📜 Сертификаты</strong></summary>
@@ -80,6 +88,10 @@
 </table>
 
 </details>
+
+---
+
+## 🚀 Проекты и разработки
 
 <details open>
 <summary><strong>📊 Data Science</strong></summary>
@@ -116,6 +128,8 @@
 
 </details>
 
+---
+
 <details>
 <summary><strong>🏢 Enterprise ML & Application Architecture</strong></summary>
 
@@ -124,6 +138,8 @@
 | [1c-enterprise-ml](https://github.com/DarkSwordman999/1c-enterprise-ml) | Прогноз оттока покупателей в 1С:УТ. Расширение обучает логистическую регрессию на BSL и рассчитывает риск по истории продаж без внешнего ML-сервиса. На данных Online Retail II при отборе 10% покупателей модель выявила 634 случая оттока против 605 у сортировки по давности покупки. [Нагрузочный тест](https://github.com/DarkSwordman999/1c-enterprise-ml/blob/main/docs/release-v1.1.md) — 500 000 прогнозов за 186,65 с в файловой базе. | 1С:Предприятие 8.5, УТ 11.5, BSL, СКД, RLS, GitHub Actions |
 
 </details>
+
+---
 
 <details>
 <summary><strong>⚙️ Backend</strong></summary>
@@ -173,6 +189,8 @@
 </details>
 
 </details>
+
+---
 
 <details>
 <summary><strong>💻 Десктопные приложения</strong></summary>
