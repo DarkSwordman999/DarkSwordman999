@@ -40,9 +40,9 @@ def banner():
             '<path d="M 28 30 H 124 M 28 30 V 65 M 880 130 H 784 M 880 130 V 95" stroke="#a51e1e" fill="none" stroke-width="2"/>',
             '<path d="M28 148 H880" stroke="url(#redline)" stroke-width="2"/>',
             '<g transform="translate(95 61)" fill="none" stroke="#ff2929" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 22 L24 0 42 17 18 42Z"/><path d="M8 26L26 8M25 35L34 26"/><circle cx="21" cy="21" r="31" opacity=".22"/></g>',
-            txt(163,48,"SOFTWARE ENGINEERING  /  PORTFOLIO",11,MUTED,600,mono=True),
-            txt(160,94,"DarkSwordman999",43,TEXT,750),
-            txt(163,122,"BACKEND  ·  DATABASES  ·  APPLIED ML",14,ACCENT,600,mono=True),
+            txt(454,48,"SOFTWARE ENGINEERING  /  PORTFOLIO",11,MUTED,600,"middle",True),
+            txt(454,94,"DarkSwordman999",43,TEXT,750,"middle"),
+            txt(454,122,"BACKEND  ·  DATABASES  ·  APPLIED ML",14,ACCENT,600,"middle",True),
             '<circle cx="856" cy="32" r="4" fill="#ff2929"/>']
     return svg(908,160,"".join(body),"DarkSwordman999 — software engineering portfolio")
 
