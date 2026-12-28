@@ -12,7 +12,7 @@
 
 ---
 
-<details open>
+<details>
 <summary><strong>⚡ Коротко обо мне</strong></summary>
 
 Я Владислав, студент ТулГУ (ИПМКН), развиваюсь на стыке **Backend, Data Engineering и прикладного ML**. Мне интересен полный цикл инженерной разработки: от предметной области и архитектуры данных до работающего продукта, измерений и развёртывания.
@@ -93,7 +93,7 @@
 
 ## 🚀 Проекты и разработки
 
-<details open>
+<details>
 <summary><strong>📊 Data Science</strong></summary>
 
 <details>

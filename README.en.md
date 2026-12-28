@@ -12,7 +12,7 @@
 
 ---
 
-<details open>
+<details>
 <summary><strong>⚡ At a glance</strong></summary>
 
 I'm Vladislav, a student at Tula State University (IAMCS), developing my expertise across **backend engineering, data engineering and applied ML**. I enjoy the entire engineering cycle: understanding the domain, designing the data architecture, building and measuring a working product, and preparing it for deployment.
@@ -87,7 +87,7 @@ Database engineering projects: [SALES](https://github.com/DarkSwordman999/SALES)
 
 ## 🚀 Projects and engineering work
 
-<details open>
+<details>
 <summary><strong>📊 Data Science</strong></summary>
 
 ### ML-based decision support · thesis projects
