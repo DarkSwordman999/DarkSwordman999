@@ -84,19 +84,14 @@ A dated snapshot of public GitHub data: [methodology and refresh](profile/) · [
 
 ---
 
-<details>
+<details open>
 <summary><strong>⚡ At a glance</strong></summary>
 
-- 🏦 **CreditDSS** — decision-support workflow for credit applications, with an expert scorecard and risk factors.
-- 🌷 **FloraPlan** — 14-day demand forecasts, purchase recommendations and recommendations for flowers approaching their sell-by dates.
-- 🎓 **VUZ-db** — real anonymized Open University data: 10.7 million activity records, PostgreSQL cohort reports, desktop GUI and tested CSV exports.
-- 🚕 **TAXI-db** — analytics on 730,000 Chicago taxi rides; a date index sped up a daily aggregate query [about 176×](https://github.com/DarkSwordman999/TAXI-db/blob/main/docs/benchmark-date-index.md).
-- 🤖 **LLM fine-tuning** — Visual Prolog dataset from six sources and a LoRA adapter for Qwen2.5-Coder.
-- 📜 **Advanced PostgreSQL certification** from the Russian national IT competency assessment system, valid until 22 June 2027.
-- 🎓 Two thesis-related ML decision-support projects: requirements, specification, architecture, model prototypes and validation.
-- 📊 **Russian regional data analysis** — 82 regions in 2000–2023. The estimated relationship between real income and poverty remains when each region is omitted in turn.
-- 🏦 Python course taught by an industry practitioner: FastAPI, SQLAlchemy + Alembic, MVC + Repository, tests and CI.
-- 💻 Two native Win32/C++17 applications, plus backend projects and SQL database engineering.
+**Python backend and data engineering · applied ML**
+
+- **Two working decision-support applications:** CreditDSS and FloraPlan, from business logic and APIs to UI and deployment.
+- **Real data at scale:** 10.7 million activity records in VUZ-db, 730,000 taxi rides in TAXI-db, and reproducible SQL benchmarks.
+- **Engineering discipline:** advanced PostgreSQL certification, transactions, automated tests, CI/CD and documented verification.
 
 </details>
 
