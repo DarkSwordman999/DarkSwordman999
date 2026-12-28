@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="477" viewBox="0 0 960 477" role="img" aria-labelledby="title description">
+<title id="title">Карта проектов</title><desc id="description">Data Science: CreditDSS · Кредитный скоринг, FloraPlan · ФлораПлан, socioeconomic-factors-analysis, MathBridge, visual-prolog-llm, 1c-enterprise-ml; Backend: kittygram-final-ad, api-final-yatube-ad, Snake RL Lab, SALES, VUZ-db, TAXI-db, lab6_Web, lab7_Databases, lab8_Ecosystem; Десктопные приложения: Restaurant Order System, DocStorage, QuotaDeck</desc>
+<style>
+.frame{fill:#07080a;stroke:#25262b;stroke-width:1.2}
+.bar{fill:#101114;stroke:#25262b;stroke-width:1}
+.panel{fill:#0c0d0f;stroke:#24252a;stroke-width:1}
+.root{fill:#111216;stroke:#313238;stroke-width:1}
+.red{fill:#ff414e}.muted{fill:#a1a1aa}.white{fill:#f4f4f5}
+.title{font-family:Segoe UI,Arial,sans-serif;font-size:19px;font-weight:700}
+.dir{font-family:Segoe UI,Arial,sans-serif;font-size:17px;font-weight:650;fill:#d8d9dc}
+.leaf{font-family:Consolas,'Courier New',monospace;font-size:17px;fill:#f1f1f3}
+.mono{font-family:Consolas,'Courier New',monospace;font-size:17px}
+.small{font-family:Segoe UI,Arial,sans-serif;font-size:15px;fill:#a1a1aa}
+.count{font-family:Consolas,monospace;font-size:14px;font-weight:700;fill:#ff5b64}
+.branch{stroke:#52525b;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.folder{stroke:#ff414e;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+</style><rect class="frame" x="1" y="1" width="958" height="475" rx="14"/>
+<rect class="bar" x="1" y="1" width="958" height="46" rx="14"/><path d="M1 47h958" stroke="#25262b"/>
+<circle cx="23" cy="24" r="4.3" fill="#ff303d"/><circle cx="39" cy="24" r="4.3" fill="#783039"/><circle cx="55" cy="24" r="4.3" fill="#383940"/>
+<text x="78" y="30" class="mono white" >$ tree -L 3 ./portfolio</text>
+<text x="936" y="30" class="small" text-anchor="end">18 проектов</text>
+<path d="M20 61h26" stroke="#ff303d" stroke-width="2.4" stroke-linecap="round"/>
+<text x="58" y="68" class="title white" >Карта проектов</text>
+<rect class="root" x="24" y="82" width="448" height="32" rx="6"/>
+<rect x="25" y="83" width="3" height="30" rx="1.5" fill="#ff303d"/>
+<path class="folder" d="M38 102v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="69" y="104" class="title white" >Data Science</text>
+<text x="458" y="103" class="count" text-anchor="end">06</text>
+<path class="branch" d="M49 124h16"/>
+<path class="folder" d="M69 128v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="96" y="130" class="dir" >ВКР · СППР на ML</text>
+<path class="branch" d="M82 148h16"/>
+<circle cx="103" cy="148" r="2.2" fill="#ff414e"/>
+<text x="113" y="154" class="leaf" >CreditDSS · Кредитный скоринг</text>
+<path class="branch" d="M82 171h16"/>
+<circle cx="103" cy="171" r="2.2" fill="#ff414e"/>
+<text x="113" y="177" class="leaf" >FloraPlan · ФлораПлан</text>
+<path class="branch" d="M82 135V171"/>
+<path class="branch" d="M49 194h16"/>
+<path class="folder" d="M69 198v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="96" y="200" class="dir" >Анализ данных и прикладной ML</text>
+<path class="branch" d="M82 218h16"/>
+<circle cx="103" cy="218" r="2.2" fill="#ff414e"/>
+<text x="113" y="224" class="leaf" >socioeconomic-factors-analysis</text>
+<path class="branch" d="M82 241h16"/>
+<circle cx="103" cy="241" r="2.2" fill="#ff414e"/>
+<text x="113" y="247" class="leaf" >MathBridge</text>
+<path class="branch" d="M82 205V241"/>
+<path class="branch" d="M49 264h16"/>
+<path class="folder" d="M69 268v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="96" y="270" class="dir" >Языковые модели</text>
+<path class="branch" d="M82 288h16"/>
+<circle cx="103" cy="288" r="2.2" fill="#ff414e"/>
+<text x="113" y="294" class="leaf" >visual-prolog-llm</text>
+<path class="branch" d="M82 275V288"/>
+<path class="branch" d="M49 311h16"/>
+<path class="folder" d="M69 315v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="96" y="317" class="dir" >Enterprise ML &amp; Architecture</text>
+<path class="branch" d="M82 335h16"/>
+<circle cx="103" cy="335" r="2.2" fill="#ff414e"/>
+<text x="113" y="341" class="leaf" >1c-enterprise-ml</text>
+<path class="branch" d="M82 322V335"/>
+<path class="branch" d="M49 114V311"/>
+<rect class="root" x="24" y="362" width="448" height="32" rx="6"/>
+<rect x="25" y="363" width="3" height="30" rx="1.5" fill="#ff303d"/>
+<path class="folder" d="M38 382v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="69" y="384" class="title white" >Десктопные приложения</text>
+<text x="458" y="383" class="count" text-anchor="end">03</text>
+<path class="branch" d="M49 404h16"/>
+<circle cx="70" cy="404" r="2.2" fill="#ff414e"/>
+<text x="80" y="410" class="leaf" >Restaurant Order System</text>
+<path class="branch" d="M49 427h16"/>
+<circle cx="70" cy="427" r="2.2" fill="#ff414e"/>
+<text x="80" y="433" class="leaf" >DocStorage</text>
+<path class="branch" d="M49 450h16"/>
+<circle cx="70" cy="450" r="2.2" fill="#ff414e"/>
+<text x="80" y="456" class="leaf" >QuotaDeck</text>
+<path class="branch" d="M49 391V450"/>
+<path class="branch" d="M49 394V450"/>
+<rect class="root" x="488" y="82" width="448" height="32" rx="6"/>
+<rect x="489" y="83" width="3" height="30" rx="1.5" fill="#ff303d"/>
+<path class="folder" d="M502 102v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="533" y="104" class="title white" >Backend</text>
+<text x="922" y="103" class="count" text-anchor="end">09</text>
+<path class="branch" d="M513 124h16"/>
+<path class="folder" d="M533 128v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="560" y="130" class="dir" >Проекты Яндекс Практикума</text>
+<path class="branch" d="M546 148h16"/>
+<circle cx="567" cy="148" r="2.2" fill="#ff414e"/>
+<text x="577" y="154" class="leaf" >kittygram-final-ad</text>
+<path class="branch" d="M546 171h16"/>
+<circle cx="567" cy="171" r="2.2" fill="#ff414e"/>
+<text x="577" y="177" class="leaf" >api-final-yatube-ad</text>
+<path class="branch" d="M546 194h16"/>
+<circle cx="567" cy="194" r="2.2" fill="#ff414e"/>
+<text x="577" y="200" class="leaf" >Snake RL Lab</text>
+<path class="branch" d="M546 135V194"/>
+<path class="branch" d="M513 217h16"/>
+<path class="folder" d="M533 221v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="560" y="223" class="dir" >Базы данных</text>
+<path class="branch" d="M546 241h16"/>
+<circle cx="567" cy="241" r="2.2" fill="#ff414e"/>
+<text x="577" y="247" class="leaf" >SALES</text>
+<path class="branch" d="M546 264h16"/>
+<circle cx="567" cy="264" r="2.2" fill="#ff414e"/>
+<text x="577" y="270" class="leaf" >VUZ-db</text>
+<path class="branch" d="M546 287h16"/>
+<circle cx="567" cy="287" r="2.2" fill="#ff414e"/>
+<text x="577" y="293" class="leaf" >TAXI-db</text>
+<path class="branch" d="M546 228V287"/>
+<path class="branch" d="M513 310h16"/>
+<path class="folder" d="M533 314v-10a2 2 0 0 1 2-2h6l3 3h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-16a2 2 0 0 1-2-2z"/>
+<text x="560" y="316" class="dir" >Курс Python · лабораторные 6–8</text>
+<path class="branch" d="M546 334h16"/>
+<circle cx="567" cy="334" r="2.2" fill="#ff414e"/>
+<text x="577" y="340" class="leaf" >lab6_Web</text>
+<path class="branch" d="M546 357h16"/>
+<circle cx="567" cy="357" r="2.2" fill="#ff414e"/>
+<text x="577" y="363" class="leaf" >lab7_Databases</text>
+<path class="branch" d="M546 380h16"/>
+<circle cx="567" cy="380" r="2.2" fill="#ff414e"/>
+<text x="577" y="386" class="leaf" >lab8_Ecosystem</text>
+<path class="branch" d="M546 321V380"/>
+<path class="branch" d="M513 114V310"/>
+<path d="M24 465h912" stroke="#24252a"/>
+</svg>

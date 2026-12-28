@@ -25,6 +25,8 @@ I care about turning ideas into working software with clear architecture, verifi
 
 <img width="100%" src="profile/navigation-en.svg" alt="Navigation map: expand Data Science, Backend or Desktop, choose a project and open its README, code and demo." />
 
+<img width="100%" src="https://darkswordman999.github.io/DarkSwordman999/profile/project-tree-en.svg" alt="Terminal-style map of profile sections and projects" />
+
 Expand a section with its arrow, then click a project name for its README, code, metrics and demonstration. The tech stack and statistics are below. For quick search and filters, use the [interactive portfolio](https://darkswordman999.github.io/).
 
 <details>
