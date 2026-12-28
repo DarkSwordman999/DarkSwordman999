@@ -10,7 +10,7 @@
 
 </div>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>⚡ At a glance</strong></summary>
@@ -35,6 +35,8 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 </details>
 
+<img width="100%" src="profile/divider.svg" alt="" />
+
 <details>
 <summary><strong>📊 GitHub statistics</strong></summary>
 
@@ -57,7 +59,7 @@ I'm Vladislav, a student at Tula State University (IAMCS), developing my experti
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 ## 🏅 Achievements and certificates
 
@@ -83,7 +85,7 @@ Database engineering projects: [SALES](https://github.com/DarkSwordman999/SALES)
 </td></tr></table>
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 ## 🚀 Projects and engineering work
 
@@ -113,7 +115,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>🏢 Enterprise ML and application architecture</strong></summary>
@@ -124,7 +126,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>⚙️ Backend and databases</strong></summary>
@@ -159,7 +161,7 @@ Labs 1–5 were removed from the public list because of their limited practical 
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>💻 Native desktop software</strong></summary>

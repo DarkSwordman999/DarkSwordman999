@@ -10,7 +10,7 @@
 
 </div>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>⚡ Коротко обо мне</strong></summary>
@@ -35,6 +35,8 @@
 
 </details>
 
+<img width="100%" src="profile/divider.svg" alt="" />
+
 <details>
 <summary><strong>📊 Статистика GitHub</strong></summary>
 
@@ -57,7 +59,7 @@
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 ## 🏅 Достижения и сертификаты
 
@@ -89,7 +91,7 @@
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 ## 🚀 Проекты и разработки
 
@@ -108,6 +110,8 @@
 
 </details>
 
+<img width="100%" src="profile/divider.svg" alt="" />
+
 <details>
 <summary><strong>📊 Анализ данных</strong></summary>
 
@@ -116,6 +120,8 @@
 | [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | Как ВРП, инвестиции и доходы связаны с бедностью, продолжительностью жизни и обеспеченностью жильём? Панельные модели с фиксированными эффектами региона и года, кластеризация и интерактивная панель. По [оценкам исследования](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/blob/main/results/REPORT.md), рост реальных доходов на 1 % связан со снижением уровня бедности примерно на **1,18 %**. | Python, pandas, statsmodels, scikit-learn, Streamlit, Docker |
 
 </details>
+
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>🤖 Языковые модели</strong></summary>
@@ -128,7 +134,7 @@
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>🏢 Enterprise ML & Application Architecture</strong></summary>
@@ -139,7 +145,7 @@
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>⚙️ Backend</strong></summary>
@@ -168,6 +174,8 @@
 
 </details>
 
+<img width="100%" src="profile/divider.svg" alt="" />
+
 <details>
 <summary><strong>🏦 Курс Python от практика из Сбера — 8 лабораторных</strong></summary>
 
@@ -190,7 +198,7 @@
 
 </details>
 
----
+<img width="100%" src="profile/divider.svg" alt="" />
 
 <details>
 <summary><strong>💻 Десктопные приложения</strong></summary>
