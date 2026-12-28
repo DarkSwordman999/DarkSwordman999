@@ -15,12 +15,17 @@
 <details>
 <summary><strong><img src="profile/ui/bolt.svg" width="17" height="17" alt="" /> At a glance</strong></summary>
 
-I'm Vladislav, a student at Tula State University (IAMCS), developing my expertise across **backend engineering, data engineering and applied ML**. I enjoy the entire engineering cycle: understanding the domain, designing the data architecture, building and measuring a working product, and preparing it for deployment.
+### I build systems that turn data into decisions
 
-- **Decision-support systems.** CreditDSS and FloraPlan are two thesis-oriented applications: explainable credit risk assessment and underwriting workflows; demand forecasting and purchase planning with stock and shelf-life constraints. Both have APIs, web interfaces, roles, audit logs and hosted demos.
-- **Data engineering.** I design and optimize PostgreSQL and SQL Server databases, including transactions, migrations, ETL, indexing and analytical reports. VUZ-db processes 10.7 million Open University activity records; TAXI-db handles 852,000 actual rides. SALES covers concurrency and database recovery. I hold an advanced PostgreSQL competency certificate.
-- **Data science and ML.** I compare statistical, boosted and neural models on real public datasets, assess metrics and calibration, and document deployment limitations. I fine-tune LLMs for Visual Prolog and implemented local customer-churn prediction inside 1C without an external ML service.
-- **Software development.** Python backend with FastAPI/Django, React and TypeScript interfaces, native C++17/WinAPI applications. I emphasize usable interfaces, clear documentation, reproducible verification and CI/CD.
+I'm Vladislav, an applied informatics student at Tula State University (IAMCS). My path into IT began with coursework and grew into an interest in building end-to-end applications, from databases and APIs to machine learning and user interfaces. I'm currently developing CreditDSS and FloraPlan as thesis projects while deepening my skills in backend engineering, data engineering and applied ML.
+
+I care about turning ideas into working software with clear architecture, verifiable results and useful documentation.
+
+#### How to explore this profile
+
+- Expand a section using its arrow: **Data Science** (ML, thesis projects, LLMs), **Backend and databases** (web projects, databases and coursework), or **Native desktop software**.
+- Click a project name in a table to find its README, code, metrics and demonstration. Hosted demos are linked separately where available.
+- Explore the tech stack, skill graph and GitHub statistics below, or use the [interactive portfolio](https://darkswordman999.github.io/) to search and filter projects by technology.
 
 <details>
 <summary><strong><img src="profile/ui/tools.svg" width="17" height="17" alt="" /> Tech stack and engineering map</strong></summary>
@@ -169,6 +174,6 @@ Two native applications use **C++17 and Windows API (Win32)** directly; QuotaDec
 |---|---|---|
 | [Restaurant Order System](https://github.com/DarkSwordman999/restaurant-order-system) | Waiter and kitchen interface from table to service. PostgreSQL restores orders after restart, preserves original prices and records revenue once. Verified with two concurrent sessions. | Windows API, C++17, PostgreSQL, libpq |
 | [DocStorage](https://github.com/DarkSwordman999/construction-doc-storage) | Native FHWA drawing catalog, SQLite and typo-tolerant trigram search. On a functional test collection of 10,000 synthetic cards, search took 51 ms and median edit save time decreased from 889 to 73 ms across seven runs. | Unicode Windows API, C++17, SQLite |
-| [QuotaDeck](https://github.com/DarkSwordman999/quotadeck) | Minimal desktop overlay and detailed dashboard for Codex, Claude Code and Free Claude Code. Read-only adapters, percentages and exact token counts when reported, separate quota, context and spend; Windows Credential Manager, 17 tests and Windows release pipeline. | Python, PySide6, JSON-RPC, HTTP API, Windows Credential Manager |
+| [QuotaDeck](https://github.com/DarkSwordman999/quotadeck) | Minimal desktop overlay and detailed dashboard for Codex, Claude Code and Free Claude Code. Read-only adapters, percentages and exact token counts when reported, separate quota, context and spend; Windows Credential Manager, 18 tests and Windows release pipeline; interactive FCC model picker. | Python, PySide6, JSON-RPC, HTTP API, Windows Credential Manager |
 
 </details>
