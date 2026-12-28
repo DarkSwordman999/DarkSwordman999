@@ -15,12 +15,19 @@
 <details open>
 <summary><strong>⚡ At a glance</strong></summary>
 
-I build applied information systems from database design and backend to UI, ML models and deployment. I study at Tula State University and research decision support systems.
+I'm Vladislav, a student at Tula State University (IAMCS), developing my expertise across **backend engineering, data engineering and applied ML**. I enjoy the entire engineering cycle: understanding the domain, designing the data architecture, building and measuring a working product, and preparing it for deployment.
 
-- **Backend and fullstack:** Python, FastAPI, Django, React and TypeScript. CreditDSS and FloraPlan are two working decision-support applications with web interfaces, roles, APIs and audit logs.
-- **Data engineering and SQL:** PostgreSQL (advanced competency certificate), SQL Server, transactions, ETL, indexing and query optimization. VUZ-db contains 10.7 million activity records; TAXI-db analyzes 852,000 actual rides in a desktop GUI.
-- **Applied ML:** credit risk, demand forecasting, socioeconomic analysis and LLM fine-tuning for Visual Prolog. I compare models on real datasets, validate metrics and document limitations.
-- **Systems development:** two native C++17/WinAPI Windows applications, a 1C extension with local ML, automated tests, reproducible builds and CI/CD.
+- **Decision-support systems.** CreditDSS and FloraPlan are two thesis-oriented applications: explainable credit risk assessment and underwriting workflows; demand forecasting and purchase planning with stock and shelf-life constraints. Both have APIs, web interfaces, roles, audit logs and hosted demos.
+- **Data engineering.** I design and optimize PostgreSQL and SQL Server databases, including transactions, migrations, ETL, indexing and analytical reports. VUZ-db processes 10.7 million Open University activity records; TAXI-db handles 852,000 actual rides. SALES covers concurrency and database recovery. I hold an advanced PostgreSQL competency certificate.
+- **Data science and ML.** I compare statistical, boosted and neural models on real public datasets, assess metrics and calibration, and document deployment limitations. I fine-tune LLMs for Visual Prolog and implemented local customer-churn prediction inside 1C without an external ML service.
+- **Software development.** Python backend with FastAPI/Django, React and TypeScript interfaces, native C++17/WinAPI applications. I emphasize usable interfaces, clear documentation, reproducible verification and CI/CD.
+
+<details>
+<summary><strong>🛠 Tech stack and engineering map</strong></summary>
+
+![Core technologies](profile/stack-en.svg)
+
+![Engineering map](profile/skills-en.svg)
 
 </details>
 
@@ -43,13 +50,6 @@ I build applied information systems from database design and backend to UI, ML m
 ![Animated contribution calendar](https://darkswordman999.github.io/DarkSwordman999/profile/snake-en.svg)
 
 </details>
-
-<details>
-<summary><strong>🛠 Tech stack and engineering map</strong></summary>
-
-![Core technologies](profile/stack-en.svg)
-
-![Engineering map](profile/skills-en.svg)
 
 </details>
 
