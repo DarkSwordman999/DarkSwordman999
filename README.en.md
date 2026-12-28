@@ -102,7 +102,6 @@ Software engineering coursework: requirements and feasibility, specification (GO
 | Project | Description | Stack |
 |---|---|---|
 | [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | Regional panel data, fixed effects, clustering and dashboard. In the [study](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/blob/main/results/REPORT.md), a 1% increase in real income is associated with an estimated 1.18% decrease in poverty. | Python, pandas, statsmodels, scikit-learn, Streamlit, Docker |
-| [Snake RL Lab](https://github.com/DarkSwordman999/the_snake) | Independent RL extension of the coursework game: Double DQN and Q-learning, three seeds, held-out benchmarks and zero-shot transfer. DQN averages 41.26 apples vs 24.79 for greedy; BFS scores higher. [Protocol and demo](https://github.com/DarkSwordman999/the_snake/blob/main/docs/rl/EXPERIMENT.md). | Python, NumPy, Pygame, RL, GitHub Actions |
 | [MathBridge](https://github.com/DarkSwordman999/md2docx-math) | Open-source contribution: upstream fix for text loss after a display equation ([PR #1](https://github.com/advancehs/md2docx-math/pull/1)); independent Markdown and screenshot OCR to editable Word. 97.78% classifier recall on 2,300 CROHME test formulas, local ONNX OCR, verified Word 16. [Metrics](https://github.com/DarkSwordman999/md2docx-math/blob/main/docs/ML.md). | Python, PySide6, ONNX, scikit-learn, OOXML |
 
 ### Language models
@@ -135,6 +134,7 @@ Software engineering coursework: requirements and feasibility, specification (GO
 |---|---|---|
 | [kittygram-final-ad](https://github.com/DarkSwordman999/kittygram-final-ad) | Cat photo album with frontend and REST API | Django, React, Docker |
 | [api-final-yatube-ad](https://github.com/DarkSwordman999/api-final-yatube-ad) | Social API: posts, comments, groups, subscriptions and JWT | Django REST Framework, SimpleJWT |
+| [Snake RL Lab](https://github.com/DarkSwordman999/the_snake) | Independent RL extension of the coursework game: Double DQN and Q-learning, three seeds, held-out benchmarks and zero-shot transfer. DQN averages 41.26 apples vs 24.79 for greedy; BFS scores higher. [Protocol and demo](https://github.com/DarkSwordman999/the_snake/blob/main/docs/rl/EXPERIMENT.md). | Python, NumPy, Pygame, RL, GitHub Actions |
 
 ### Database engineering
 
