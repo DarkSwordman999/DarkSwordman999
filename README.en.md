@@ -27,20 +27,20 @@ I build applied information systems from database design and backend to UI, ML m
 <details>
 <summary><strong>📊 GitHub statistics</strong></summary>
 
-![GitHub statistics: contributions, current and longest streak, repositories and stars](profile/stats-en.svg)
+![GitHub statistics: contributions, current and longest streak, repositories and stars](https://darkswordman999.github.io/DarkSwordman999/profile/stats-en.svg)
 
-[![Repository languages — click to see all](profile/languages-en.svg)](profile/languages-all-en.svg)
+[![Repository languages — click to see all](https://darkswordman999.github.io/DarkSwordman999/profile/languages-en.svg)](https://darkswordman999.github.io/DarkSwordman999/profile/languages-all-en.svg)
 
 <details>
 <summary>All repository languages</summary>
 
-![All repository languages](profile/languages-all-en.svg)
+![All repository languages](https://darkswordman999.github.io/DarkSwordman999/profile/languages-all-en.svg)
 
 </details>
 
 ### Contribution calendar
 
-![Animated contribution calendar](profile/snake-en.svg)
+![Animated contribution calendar](https://darkswordman999.github.io/DarkSwordman999/profile/snake-en.svg)
 
 </details>
 

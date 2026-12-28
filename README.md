@@ -27,20 +27,20 @@
 <details>
 <summary><strong>📊 Статистика GitHub</strong></summary>
 
-![Статистика GitHub: вклады, текущая и рекордная серии, репозитории и звёзды](profile/stats-ru.svg)
+![Статистика GitHub: вклады, текущая и рекордная серии, репозитории и звёзды](https://darkswordman999.github.io/DarkSwordman999/profile/stats-ru.svg)
 
-[![Языки репозиториев — нажмите, чтобы увидеть все](profile/languages-ru.svg)](profile/languages-all-ru.svg)
+[![Языки репозиториев — нажмите, чтобы увидеть все](https://darkswordman999.github.io/DarkSwordman999/profile/languages-ru.svg)](https://darkswordman999.github.io/DarkSwordman999/profile/languages-all-ru.svg)
 
 <details>
 <summary>Все языки репозиториев</summary>
 
-![Все языки](profile/languages-all-ru.svg)
+![Все языки](https://darkswordman999.github.io/DarkSwordman999/profile/languages-all-ru.svg)
 
 </details>
 
 ### Календарь активности
 
-![Анимированный календарь активности](profile/snake-ru.svg)
+![Анимированный календарь активности](https://darkswordman999.github.io/DarkSwordman999/profile/snake-ru.svg)
 
 </details>
 
