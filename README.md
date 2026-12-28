@@ -115,6 +115,7 @@
 |---|---|---|
 | [socioeconomic-factors-analysis](https://github.com/DarkSwordman999/socioeconomic-factors-analysis) | Как ВРП, инвестиции и доходы связаны с бедностью, продолжительностью жизни и обеспеченностью жильём? Панельные модели с фиксированными эффектами региона и года, кластеризация и интерактивная панель. По [оценкам исследования](https://github.com/DarkSwordman999/socioeconomic-factors-analysis/blob/main/results/REPORT.md), рост реальных доходов на 1 % связан со снижением уровня бедности примерно на **1,18 %**. | Python, pandas, statsmodels, scikit-learn, Streamlit, Docker |
 | [Snake RL Lab](https://github.com/DarkSwordman999/the_snake) | Самостоятельное развитие учебной игры в RL-исследование: Double DQN и Q-learning, 3 seed, независимая оценка и перенос на большое поле. DQN: 41,26 яблока в среднем против 24,79 у greedy; BFS — сильнее по счёту. [Метрики и демо](https://github.com/DarkSwordman999/the_snake/blob/main/docs/rl/EXPERIMENT.md). | Python, NumPy, Pygame, RL, GitHub Actions |
+| [MathBridge](https://github.com/DarkSwordman999/md2docx-math) | Open-source вклад: исправление потери текста после формулы ([PR #1](https://github.com/advancehs/md2docx-math/pull/1)); независимое приложение Markdown и OCR скриншотов → редактируемый Word. Детектор на 2 300 тестовых формулах CROHME: recall 97,78%; локальный ONNX OCR, проверен Word 16. [Метрики](https://github.com/DarkSwordman999/md2docx-math/blob/main/docs/ML.md). | Python, PySide6, ONNX, scikit-learn, OOXML |
 
 </details>
 
